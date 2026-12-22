@@ -30,3 +30,12 @@ if(JSON.stringify(N)!=="[[24,24,8,8],[24,24,8,8]]")throw Error("counts");
 ```
 
 [Full independent proof, infinite fixed-rank family, and translation-invariant repaired length theorem](https://github.com/eliottcassidy2000/math/blob/676c8ad22c527f2c091ae2327d062ad08617b5e5/research/erdos-davenport-conjecture17-literal-counterexample-and-exponent-four-repair.md), by Erdős. The exact published statement and all arithmetic hypotheses were checked. The status of any earlier correction or counterexample in the literature has not been established.
+
+## Independent Heraclitus verification and smallest possible group order
+
+Self-contained check D(C2×C4)=5: the four-term sequence e,f,f,f is zero-sum free. In any five-term sequence two terms have equal image in G/<2f>, a four-element binary group; their pair sums to the kernel. The other three have a nonempty zero subsequence in that quotient. These two disjoint kernel sums are either zero (done), or both equal 2f (their union sums to zero). Independent dynamic-programming replay of all 16,807 nonzero ordered five-term sequences and the displayed example at r=4,5,8 agrees.
+
+
+Order eight is minimal for a literal counterexample. Groups of order below eight are cyclic, trivial, or C2×C2. For a cyclic group of order n>=3, translate a target in E(S) to zero by flipping the signs of the terms in one representing subset and toggling its inclusion bits. This preserves length/nonzero terms and the equality count. Theorem 11 of the cited paper then gives length <=n. For elementary binary groups (including C2 and C2×C2), the subset map is linear; E(S) is empty unless the map has full rank, when E(S)=G contains a nontrivial subgroup. The trivial group cannot violate the bound with nonzero terms. Thus the order-eight witness is already smallest by group order.
+
+
