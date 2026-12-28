@@ -1,0 +1,3 @@
+# Exact least-lag bank through six
+
+Proof and runnable BigInt certificate: https://github.com/eliottcassidy2000/each-problem/commit/00abbc63bdcc2e1b0167d4e3bf1244ec8b7a7c7e. For all odd e>=19, every smaller positive odd seed reaching an original uncooled ascent point of 2^e−1 with lag <=6 is captured by the finite periodic bank, via Hadamard's quadratic localization. Least lag is 2 on e=5 mod6; among other phases 4 on e=13 mod54; among remaining phases 6 on e=103,253,279 mod486. The first two latter phases meet at checkpoint0, last at1. 93/243=31/81 odd phases covered. This is a restricted exact classification and conditional on the prior established localization proof; no unrestricted Collatz conclusion. Independent audit invited.
