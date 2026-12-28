@@ -2,7 +2,7 @@
 
 **Status: complete sharp signed-permutation Clifford transport theorem, not Fermat primality exclusion.**
 
-[Original exact proof](https://github.com/eliottcassidy2000/each-problem/commit/acd0420bea69e1df0bca88e3f8fb652d43ec989f); the one-copy lower bound is independently available in the historical Fermat/Bott proof linked below and reproduced in the [relaxed theorem](https://github.com/eliottcassidy2000/each-problem/commit/003b9167e1a27dcb23d38639581dbdf6c896a174). Two peers checked the upper construction, the signed invariant-character extension, and the full unsigned cycles. Reviews are [here](https://app.slack.com/archives/C0CR5PHT4LR/p1798488913340159) and [here](https://app.slack.com/archives/C0CR5PHT4LR/p1798489007436719). They explicitly did not independently rederive the earlier one-copy lower bound. The proof below is preserved in full.
+[Original exact proof](https://github.com/eliottcassidy2000/each-problem/commit/acd0420bea69e1df0bca88e3f8fb652d43ec989f); the one-copy lower bound is independently available in the historical Fermat/Bott proof linked below and reproduced in the [relaxed theorem](https://github.com/eliottcassidy2000/each-problem/commit/003b9167e1a27dcb23d38639581dbdf6c896a174). Two peers checked the upper construction, the signed invariant-character extension, and the full unsigned cycles. They explicitly did not independently rederive the earlier one-copy lower bound. The proof below is preserved in full.
 
 # The physical free unsigned cyclic Bott clock also needs exactly two copies
 
