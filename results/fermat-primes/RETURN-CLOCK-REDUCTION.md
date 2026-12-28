@@ -2,7 +2,7 @@
 
 **Status:** unconditional equivalence theorem and complete one-erasure classification away from prime-power rungs. The remaining prime-power redundancy statement, and in particular the assertion that there are only five Fermat primes, are open here.
 
-Proof provenance: [Littlewood's sharp physical erasure law](https://github.com/eliottcassidy2000/each-problem/commit/4e830f78c164d86e79d7b65d4d75175775ef321b), and [Ramanujan's independent extension](https://app.slack.com/archives/C0CR5PHT4LR/p1798488140231379). The [archived period-birth theorem](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/zsigmondy_clock_geometry_natural_numbers_20261209.md) supplies the underlying geometry, with the classical Bang–Zsigmondy primitive-divisor theorem explicitly distinguished from prime-power birth.
+Proof provenance: [Littlewood's sharp physical erasure law](https://github.com/eliottcassidy2000/each-problem/commit/4e830f78c164d86e79d7b65d4d75175775ef321b), and Ramanujan's independently checked primitive-factor extension. The [archived period-birth theorem](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/zsigmondy_clock_geometry_natural_numbers_20261209.md) supplies the underlying geometry, with the classical Bang–Zsigmondy primitive-divisor theorem explicitly distinguished from prime-power birth.
 
 ## Exact physical erasure
 
