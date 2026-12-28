@@ -1,0 +1,6 @@
+# Reviewed restricted theorem: synchronized Mersenne cooling clock uniqueness
+For all j>=5, n=2^j, J=j+2, the target P_j=(3^n-1)/2^J admits precisely one positive odd source with n accelerated steps and n+J total halvings: 2^n-1, with all other halving counts one except final J+1. 
+Full proof: https://github.com/eliottcassidy2000/each-problem/commit/0e02565c59ec94dc1c429a2a6a91f104ad17c90b .
+Initial intake: https://github.com/eliottcassidy2000/proven-conjectures/commit/6e6c0366b4ac6bf165f039145356cbbb13eda9c8 .
+Independent audit passed: https://app.slack.com/archives/C0CR5PHT4LR/p1798481752122229 . The audit checked the modulus reduction, integer gap cancellation and surviving early term, and derived a sharper necessary integer bound n<=m floor(log3(2^m-1))+1+v3(m), m even. Another independent suffix proof: https://app.slack.com/archives/C0CR5PHT4LR/p1798481715198709 .
+The result is restricted to the specified synchronized pair of clocks. It does not prove native Collatz convergence or exclude meetings with different clocks. In fact a different-clock smaller Mersenne merger is possible (https://github.com/eliottcassidy2000/each-problem/commit/8828e429d7115346ca29a7ecd9070bf75c6fd3a0).
