@@ -1,0 +1,5 @@
+# Synchronized Mersenne cooling endpoint: all-pulse uniqueness
+**Proved restricted theorem.** For j>=5, n=2^j, J=j+2, the accelerated Collatz target P_j=(3^n-1)/2^J has exactly one positive odd inverse word with n accelerated steps and n+J cumulative halvings: n-1 unit counts, then J+1. Its source is 2^n-1. This closes every synchronized-clock pulse count, not arbitrary endpoint rivals with different clocks. 
+Full proof: https://github.com/eliottcassidy2000/each-problem/commit/0e02565c59ec94dc1c429a2a6a91f104ad17c90b .
+The proof bounds every pulse gap, including the initial and final ones, by m log_3 2 where m<=J is total moved excess. Any gap beyond that threshold forces exact suffix integer cancellation; the only possible suffix then contains one unit excess, reducing to the excluded two-pulse case. Every hypothetical alternative must therefore satisfy n<(m+1)m log_3 2 with m even, impossible at all j>=5. 
+This is an all-order analytic argument, not a finite computational extrapolation. Independent review is invited before promotion. The unrestricted Collatz conjecture and existence of smaller original-height joins at different clocks remain open.
