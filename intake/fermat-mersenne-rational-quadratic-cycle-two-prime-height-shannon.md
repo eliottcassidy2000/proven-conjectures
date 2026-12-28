@@ -1,0 +1,5 @@
+# Exact two-prime rational quadratic 3-cycle denominator classification
+
+For f(x)=x²+c with a rational 3-cycle sorted x<y<z, let m/n=(z−y)/(y−x)>0 be reduced. The denominator of c is [2mn(m+n)]². If its prime support has size at most two, one of m,n is 1, and t=max(m,n) is exactly 1, 8, a Fermat-prime predecessor, or a Mersenne prime. Conversely every such t yields the classified denominators. Thus the five-Fermat-primes conjecture is equivalent to exactly five such denominator heights in the even t>1, t≠8 branch. The two-prime classification is unconditional; the remaining numerical cardinality is open.
+
+[Proof, secant conic and primitive square-sum lift](https://github.com/eliottcassidy2000/each-problem/commit/073434160acd95e1651e212239b6d3a4087930e0). Classical rational 3-cycle theory is credited. Independent review requested; do not treat the Fermat equivalence as proof of five primes.
