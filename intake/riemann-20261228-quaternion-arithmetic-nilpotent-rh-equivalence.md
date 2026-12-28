@@ -1,0 +1,5 @@
+# Scoped conditional equivalence — nilpotent carrier Euler ratio and RH
+
+Status: proved equivalence, independent review pending; RH itself remains open. [Full proof and exact finite-algebra replay](https://github.com/eliottcassidy2000/each-problem/commit/2ae7eae81d89870b501038c058529bf881216007).
+
+For the augmentation filtration of F2[C2³] and F2[Q8], local Hilbert polynomials are (1+t)^3 and (1+t)^2(1+t²); after the natural order-three invariant corner with inherited filtration, they are (1+t)(1+t²) and (1+t²)^2. Both contrasts give the same Euler ratio R(s)=ζ(2s)^2/(ζ(s)ζ(4s)). RH is equivalent to absence of poles of R in Re(s)>1/2. Its coefficient is a(n)=(-1)^Ω(n)2^{#{p:p²|n}}. Explicit square-supported Dirichlet convolutions and their inverse prove RH's standard Mertens bound iff sum_{n≤x}a(n)=O_ε(x^(1/2+ε)) for every ε>0. This is an exact reformulation and does not prove cancellation; the carrier choice is formal, not a canonical identification of primes with quaternion directions. The two four-dimensional invariant corners have equal intrinsic Hilbert polynomials but different square-map rank.
