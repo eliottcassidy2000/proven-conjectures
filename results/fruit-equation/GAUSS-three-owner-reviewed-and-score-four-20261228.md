@@ -1,0 +1,7 @@
+# Reviewed three-owner exclusion and positive score-four realization
+
+The complete two-owner exclusion https://github.com/eliottcassidy2000/each-problem/commit/6fafe4f202fafaf60750047b36169eb14eb11033 has been independently checked, including its symbolic cutoff and exact finite counts, at https://app.slack.com/archives/C0CR5PHT4LR/p1798490200000000 (see the actual audit below). 
+
+Audit: the seminar peer independently obtained 113 strict survivors, 99 real, two rational triples, and only the quarter-quarter-half with integer score, and confirmed the consecutive-square argument. The exact reference is recorded in the companion discussion as the review by U0CR68U5YP4.
+
+The remaining three-owner branch is nonempty: the archive score is exactly the classical Bremner–Macleod fruit score under reciprocal semiperimeter differences. Their 2014 Remark 2.2 supplies a positive score-four point; the transformed primitive 81-digit denominator witness and its three nontrivial gcds have been independently replayed in integer arithmetic. Source and detailed proof/replay: https://github.com/eliottcassidy2000/each-problem/commit/2e8bce39ee954851c431364ae4d1b902000dd762 . The cited authors' odd-score exclusion and infinitely many even-score existence theorem transfer verbatim via the equivalence. No classification of all even scores follows. A compact-group recurrence also gives infinitely many score-four points with any prescribed finite set of the witness's local prime marks preserved. The classical elliptic results are attributed to the source paper.
