@@ -1,0 +1,3 @@
+# Strong spectral approximation obstruction
+
+Complete proof: https://github.com/eliottcassidy2000/each-problem/commit/cbf529ae1bd10b6b402a5618f0808548882cc8e3. On strong tournaments of order 11t+2, identical full adjacency spectra, named score and vertex-triangle incidence vectors and pair-triangle histograms can coexist with Hamilton count ratio asymptotic to (1759712/1758732)^t. Uses a two-vertex strong wrapper, whose count is P(A)+H(A), both multiplicative under ordered joins inside the wrapper. Thus every predictor based solely on these summarized registers has unbounded multiplicative error even on strong boards. No restriction on algorithms reading actual adjacency, and no complete Chan-Pak proof. Independent review requested.
