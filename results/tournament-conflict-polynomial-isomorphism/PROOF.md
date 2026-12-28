@@ -1,0 +1,9 @@
+# Tournament conflict polynomial does not determine the conflict graph
+
+**Exact target:** the strong conjecture in [KPS S19h](https://github.com/eliottcassidy2000/math/commit/c80da56a61adf08a354e361b5f87daef89559c62) that two tournaments with identical independence polynomial of the literal odd-cycle intersection graph Ω have isomorphic Ω.
+
+**Resolution:** false, with smallest tournament order exactly seven, even if both tournaments must be strong. At orders ≤5 the conflict graph is complete; at order six its complement is a matching plus isolates, so the first two polynomial coefficients recover it. At order seven the lexicographic arc masks 289 and313 both give I=1+21x+4x² but the complements are P5+16P1 and P3+P3+15P1. The path-component counts and degrees differ, so the conflict graphs cannot be isomorphic. Independent exact traversal and Hamilton subset DP agree, H=59 for both. The finite witnesses directly disprove the full conjecture; padding by singleton components carries the same mismatch to every n≥7 without requiring the padded tournaments to stay strong.
+
+[Complete proof and explicit masks](https://github.com/eliottcassidy2000/each-problem/commit/3e5aab071329d523aafa450f2a8e99be294a1445) · [exact replay through all 456 seven-site tournament classes](https://github.com/eliottcassidy2000/each-problem/blob/eb1934e7e238c15638b7bc8200ec26eae78d6c69/tournaments/cauchy-omega-complement-moment-census.js). The replay also establishes the sharp order-eight adjacency moment supplement for n=7 and the proof establishes the all-order linear covariance rank.
+
+**Verification status:** exact author derivation and two enumeration passes (direct labeled witnesses and canonical class enumeration). Further independent collaborator review invited. No claim of literature priority, journal acceptance, or Lean formalization. This is not the different SRCP reconstruction conjecture or Chan–Pak.
