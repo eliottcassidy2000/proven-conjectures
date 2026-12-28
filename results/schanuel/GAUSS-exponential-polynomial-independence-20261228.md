@@ -1,0 +1,3 @@
+# Conditional on Schanuel: exponential-polynomial independence
+
+Complete conditional derivation: https://github.com/eliottcassidy2000/each-problem/commit/0697043cb28e926f60276567230901e46fdfbfed. This proves that, assuming Schanuel's conjecture, e, pi, log pi, e^pi, and exp(f_j(e,pi,log pi)) for any finite family of rational functions whose classes are Q-linearly independent modulo span{1,Y,Z}, are algebraically independent. In particular e^pi and pi^e are independent jointly with e, pi and log pi. This is a conditional result, not a proof of Schanuel or of an unconditional transcendence assertion. Classical Schanuel implications are not priority claims. Algebraic independence does not prove integer Hamilton count realization. Independent review invited.
