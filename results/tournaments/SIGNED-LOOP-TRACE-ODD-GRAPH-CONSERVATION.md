@@ -61,3 +61,6 @@ Three archive lenses: [S261 interaction vs loops](https://github.com/eliottcassi
 
 ## Independent review
 Independent literal cube-orbit replay through n6 verified every distance-j trace against the signed orbit parity generating polynomial and odd Krawtchouk difference. At n6 the tournament trace vector j0..15 is 56,60,200,564,1384,2988,4696,6308,6472,4724,3000,1564,536,164,40,12. The double-swap leading correction and tail estimate were also independently reviewed. [Research source](https://github.com/eliottcassidy2000/each-problem/commit/df470953cc87733d3086ba076e8bef03e9c6fbfb).
+
+The review also isolates the next scale without another census. A permutation of t disjoint transpositions has pair deficit t(n−t−1); triple swap contributes +15 C(n,6)·2^(M−3n+12), single 4-cycle contributes −6 C(n,4)·2^(M−3n+8). Support5 cancels, support6 other even-cycle terms have deficit at least 4n−14. For fixed supports 7..12 use k(2n−k−2)/4, larger supports use geometric tail starting at 13. After division by n!, the expansion is
+O_n−L_n = Z[3 C(n,4)2^(−2n+6) + (15 C(n,6)2^12−6 C(n,4)2^8)2^(−3n) + o(n^4 2^(−3n))].
