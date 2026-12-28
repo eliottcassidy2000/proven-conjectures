@@ -207,23 +207,30 @@ for r in range(2,6):
   assert h==t,(r,m,h,t)
 print('510 local boards; 18 equality masks; 10 Hamilton DPs through r=5')
 
-from collections import Counter
-masks=[];ex=set()
+
+masks2=[]
+excesses=set()
 for mask in range(1,511):
- c=cycles(local(mask));p=sum(not(a&b) for a,b in combinations(c,2))
- if p!=1:continue
- e=len(c)-2;ex.add(e)
- if e==7:
-  x=mask if mask.bit_count()<=4 else 511^mask
-  ij=[divmod(i,3) for i in range(9) if x>>i&1]
-  assert len(ij)==2 and (ij[0][0]==ij[1][0] or ij[0][1]==ij[1][1]);masks.append(mask)
-assert len(masks)==36 and 5 not in ex and 6 not in ex
-for r in range(2,6):')[0])
+    c=cycles(local(mask))
+    if sum(not(a&b) for a,b in combinations(c,2))!=1:
+        continue
+    e=len(c)-2
+    excesses.add(e)
+    if e==7:
+        x=mask if mask.bit_count()<=4 else 511^mask
+        ij=[divmod(i,3) for i in range(9) if x>>i&1]
+        assert len(ij)==2 and (ij[0][0]==ij[1][0] or ij[0][1]==ij[1][1])
+        masks2.append(mask)
+assert len(masks2)==36 and 5 not in excesses and 6 not in excesses
 for r in range(2,6):
- for m in range(r-1):
-  A=mk(r,m);b=3*(m+1)+1; A[0]^=1<<b;A[b]|=1
-  h=hp(A);t=23*3**(r-2) if m==0 else 3**(r-2)*(7+18*4**m)
-  assert h==t,(r,m,h,t)
-print('510 masks,',len(masks),'second-gap equality masks, 10 Hamilton DPs')
+    for m in range(r-1):
+        A=mk(r,m)
+        b=3*(m+1)+1
+        A[0]^=1<<b
+        A[b]|=1
+        h=hp(A)
+        t=23*3**(r-2) if m==0 else 3**(r-2)*(7+18*4**m)
+        assert h==t,(r,m,h,t)
+print("510 masks, 36 second-gap equality masks, 10 Hamilton DPs")
 
 ```
