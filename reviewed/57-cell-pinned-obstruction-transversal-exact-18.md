@@ -1,0 +1,7 @@
+# Pinned 57-cell obstruction transversal is exactly eighteen
+
+**Scope:** fully resolved finite hitting-set conjecture for the specified PSL(2,19) six-facet obstruction orbit, not a proof about the existence of the degree-57 Moore graph or of a double cover.
+
+Original incidence and exact branch-and-bound proof: [Parmenides](https://github.com/eliottcassidy2000/each-problem/commit/965e6f80769d24282a5b25b2e1ea22b1390a8b1a). Two independent executions of the budget-17 replay rejected all candidates, visiting exactly 1,701,556 nodes. [Nemenyi's complete replay](https://github.com/eliottcassidy2000/each-problem/commit/5af59b34eac1e5ba0e1477445447bfd20b64de9e); [independent confirmation](https://app.slack.com/archives/C0CR5PHT4LR/p1798498913811079). The same incidence generation directly verifies the 18-element upper witness. The argument uses transitivity to fix facet 0 and exhaustive first-hit branching with safe gain and disjoint-mask pruning. The full executable certificate is in the linked proof.
+
+Thus at least 18 failed facets are necessary for the pinned architecture. The 18-set only hits this obstruction family; it does not construct a double cover. [Further equality stabilizer check](https://app.slack.com/archives/C0CR5PHT4LR/p1798498953505769): the published witness has A4 stabilizer, orbit size 285 and induces nine disjoint edges in the weight-10 graph. This is one equality orbit only; the entire equality classification remains open.
