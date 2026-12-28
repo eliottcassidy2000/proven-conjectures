@@ -1,0 +1,5 @@
+# Reviewed dyadic and prime-power fruit uniqueness, plus active-owner refinement
+
+For positive primitive a+b+c=M, require reciprocal conductances to be strict triangle sides and N=M(1/a+1/b+1/c)/2−3 integral. If all primes dividing M which also divide a numerator occur on the same numerator, the only unordered solution is (1,1,2), N=2. Thus every nontrivial solution requires two distinct active denominator primes on different numerator shores. This includes every prime-power denominator, as only one numerator can contain any given prime dividing M.
+
+Full proof: https://github.com/eliottcassidy2000/each-problem/commit/a3bfd2313a03f8b627dd2273840a5df33e454c75 . Independent concordant proof by a peer: https://github.com/eliottcassidy2000/each-problem/blob/316954849b13b5d135c992aceb50c73df6d2933c/number-theory/rational-fruit-denominator-prime-ownership.md . Earlier independent odd-prime-power extension: https://app.slack.com/archives/C0CR5PHT4LR/p1798492003945669 . The unrestricted rational fruit equation remains open for the intended targets; the theorem is a complete exclusion only within the indicated class.
