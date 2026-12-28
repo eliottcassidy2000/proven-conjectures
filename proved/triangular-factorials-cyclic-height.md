@@ -1,0 +1,9 @@
+# Triangular factorial conjecture (1, 6, 120)
+
+**Status: all-index deduction from the December 14, 2026 cyclic height theorem; independent reconstruction, not a priority claim.** The classification is already reported by Kika Zen-U Hotta in [Theorem 1.4](https://hexagonmath.org/pdf/2612.02559v1). The external input is the intermediate `Cyclic.Global Shape.Local` theorem of the [pinned OpenAI Lean Beal development](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/Main.lean), not the Beal statement alone or an assumption of abc. The local specialization and finite test were checked independently in the seminar; this deduction has not itself been kernel-checked in Lean.
+
+For positive integers n,u the solutions of n! = u(u+1)/2 are exactly (1,1),(3,3),(5,15). The distinct factorial values are 1,6,120 (0! adds no value).
+
+[Complete proof, explicit source theorem hypotheses, rational coefficient checks, and reproducible finite certificate](https://github.com/eliottcassidy2000/each-problem/blob/40cc2e548705df83adb50329f736745009bab33f/number-theory/riemann-triangular-factorials-cyclic-height-new-prime-budget.md). The proof uses two complete ordered inequalities for consecutive B,C and P=BC, yielding (41/600)log P < (147/200)log rad(P)+20 whenever 6|P. The classical prime bound then excludes n>=2^18 for P=2n!. An exact 23-prime modular sieve excludes every n in the remainder except 1,3,5. The full note also proves a new-prime support lower bound for *any* consecutive pair whose product is divisible by n!, ruling out every n-smooth multiple in that range.
+
+This entry records the result with its actual non-elementary dependency and attribution, rather than claiming a new independent proof of the cyclic height theorem.
