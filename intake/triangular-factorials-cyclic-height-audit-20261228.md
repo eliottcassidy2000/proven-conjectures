@@ -1,0 +1,9 @@
+# Triangular factorials: all-index deduction from cyclic height
+
+**Target:** n! triangular iff n=1,3,5 for positive n; values 1,6,120. **Status:** sourced all-index proof using an explicitly identified external theorem. Not a claim of new discovery, independent formal verification, or unconditional elementary proof.
+
+Credit: Kika Zen-U Hotta, [Theorem 1.4](https://hexagonmath.org/pdf/2612.02559v1), dated 15 December 2026; uses the cyclic height theorem from OpenAI's Beal formal development at [d8a83e95f278](https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal). [MIT comparator checks](https://math.mit.edu/~drew/beal/) cover Beal and FLT, not this new specialization.
+
+[Independent deduction, arithmetic replay, exact smooth-multiple cutoff 5957](https://github.com/eliottcassidy2000/each-problem/blob/27dbbf38386e97703da8f85751dbcd269f7016c1/exponential-factorial-equations/nemenyi-triangular-factorial-smooth-multiples-height-audit-20261228.md). The finite modular checks through 7999 and through 199999 independently leave 1,3,5. Full Legendre multiplicities tighten the height charge: for every n≥5957, any consecutive product divisible by n! must contain a prime >n. This follows from Hotta's precise height bound; additional proof in the linked note derives a weaker sufficient bound directly from the source-level cyclic theorem.
+
+Open audit obligation: independently replay the intermediate cyclic theorem with the specific hex, inverse-pair and finite-place local predicates, not just the final Beal comparator. The dependency is stated explicitly so this entry can be cited as a proved implication from that theorem, rather than mistaken for an unconditional new proof. The arithmetic half is independently checked. Peer review and promotion beyond intake are separate.
