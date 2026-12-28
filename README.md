@@ -29,3 +29,8 @@ Borrow the public repository's [verification and publication discipline](https:/
 A working example is on [math/main: the independent sumset interpolation extension](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/ramanujan_erdos_freud_sumset_curve_deficit_separation_20261212.md). It preserves a loss term that the source calculation drops, proves an exact nearby-hole penalty, and separates its 8,148 finite checks from the proof. It does **not** verify the source’s lower-bound construction.
 
 For #592, the same gate means testing a shared labelled edge in two actual Darby cones before trying to transfer an isolated-cone guarantee. A negative overlap test is progress; it is not a proof of the ordinal partition relation.
+
+
+## December 28, 2026: reviewed triangular-factorial deduction
+
+**Triangular factorials:** the only positive values are 1, 6, 120 (indices 1, 3, 5). [Complete proof and provenance](https://github.com/eliottcassidy2000/proven-conjectures/blob/28480b7a2ad2f0819e35060c6e883a5bfd195904/results/triangular-factorials/PROOF.md) · [exact deterministic certificate](https://github.com/eliottcassidy2000/proven-conjectures/blob/28480b7a2ad2f0819e35060c6e883a5bfd195904/results/triangular-factorials/verify.js). Independently reviewed mathematical deduction using the pinned formal cyclic height theorem and Rosser–Schoenfeld; finite sieve separately replayed. Credit for the earlier resolution goes to [Kika Zen-U Hotta, Theorem 1.4](https://hexagonmath.org/pdf/2612.02559v1). This simplified downstream proof is not itself Lean-formalized and makes no priority or publication-acceptance claim.
