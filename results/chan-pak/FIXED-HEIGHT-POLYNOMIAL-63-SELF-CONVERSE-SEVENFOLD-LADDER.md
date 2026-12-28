@@ -71,3 +71,5 @@ Three archive lenses: [7/21/63 square-sum and Chan–Pak ladder](https://github.
 
 ## Independent review
 Separate canonical extension and DP independently reproduced every order count through 8, both H63 masks, strong status, and their converse pair; the reviewer verified Busch's published Corollary1 and the SCC generating functions. This makes the 7,21 and self-converse 63 exclusions globally certified. [Research source](https://github.com/eliottcassidy2000/each-problem/commit/5d6404b750935355e1eee077d26c2aa55b4cc6b4).
+
+The reviewer additionally found an even-order strong self-converse H189 witness, n8 row masks [98,108,1,245,7,212,20,87], reversing involution i→i xor 1. Independent literal DP gives H189. Thus for odd k≥3 the degree (k−3)/2 of the sevenfold SC quasipolynomial is attained on both parities. The degree (k−4)/2 for even k≥4 is proved on odd orders; an even-order H567 central witness is still not established here. The 9-site H567 witness was independently checked by BigInt DP and full strong reachability.
