@@ -41,3 +41,11 @@ For fixed j>=1 choose r in an infinite progression with 2^r=5 mod 3^j, and choos
 Cauchy independently checked all 32 suffixes and 231 positive lifts (r=24..100); Hadamard independently reproduced nearest gaps 916, 2272, 5500 for r=24,30,50, and no gap <=20000 at r=100. The original and reviewed artifacts contain replay code. The new counting argument is all-order, not an extrapolation from these finite tests.
 
 Next open problem: pointwise quantitative lower rates, or removal of the equal-clock/equal-count restriction.
+
+## Sharper two-budget theorem (Parmenides, independently checked)
+
+[Parmenides' proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/81e6cf4523eb4a1d8ef8abab78776f62174a40d3) improves the count from 3D to **2D**. Indeed for q>=6 reaching 1, let K,E be the odd/even counts before first entry. No odd 5 or 7 occurs, and odd 3 occurs at most once. All other odds are at least 9, so forward multiplication yields
+1 >= q*(12/13)*(13/9)^K*2^(-E).
+For E>=26 and K>=2E-6 the right side exceeds 1: at E=26 it is at least (72/13)(13/9)^46/2^26 > 1, and each extra even-budget unit multiplies the bound by 169/162>1. Therefore first-hit time K+E<=3E-7. For the u=2 gate the terminal chain gives E=r+2 and time 3r+1=3E-5. For u=3 it gives E=r+3 and time 3r+3=3E-6. Both are impossible for r>=24. For the u=1 gates, E=r or r+1 and the first-hit time is <=3r: this follows from the same inequality for E>=26; for E=24,25 the numerical bound at K=2E-3 already exceeds 1, so K+E<=3E-4. Thus the exact d_r is the minimum q-5 among q>=6 whose U orbit reaches 1 with E=r or r+1. The explicit rival guarantees the minimum lies below the positivity cutoff.
+
+Consequently each q contributes to at most two depths, #{r>=24:d_r<=D}<=2D and limsup d_r/r>=1/2. The three-gate bound above is valid but superseded by this tighter statement. No unproved assertion about other negative trajectories is needed.
