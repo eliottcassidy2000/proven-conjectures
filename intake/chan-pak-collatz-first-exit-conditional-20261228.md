@@ -1,0 +1,5 @@
+# Conditional implication: Chan–Pak from Collatz and two physical inverse gates
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/each-problem/blob/0061ca6a0734690445bd43ea9b1c3c14899d32a7/chan-pak/nemenyi-collatz-first-exit-and-triangle-division-threshold-20261228.md). Under ordinary Collatz, Chan–Pak is equivalent to two inverse-closure conditions on the Hamilton path spectrum along the conjugate count axis: inverse halving 2b−1 on admissible counts, and restricted division by three on h≡3 mod4. The five explicit attained seeds 3,5,9,13,41 prevent exits through the two holes. These closures are not established; no unconditional resolution is claimed.
+
+Unconditional subtheorem: cyclic triangle-module division by 3 via replacement by a transitive pair works exactly when its exterior crossing graph has matching number ≤1. Failure first becomes possible at H=99; the 16 quotient boards give a finite exact certificate and extend by induced path insertion. This is a structural limit on one physical compiler.
