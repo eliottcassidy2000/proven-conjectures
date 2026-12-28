@@ -1,0 +1,9 @@
+# Erdős 592 — countable partition ordinals (external formal classification)
+
+**Status: two externally reported fresh Lean kernel replays of the full classification, not our proof and not human-refereed in the cited report.**
+
+For countable β, ω^β → (ω^β,3)^2 iff β∈{0,1,2}, or β=ω^γ where the expanded Cantor normal form of γ has one or two terms, or exactly three terms each equal to 1 or an epsilon number. Multiplicities count. In particular γ=3 and γ=ε₀+2 are positive; γ=ω+2 is negative. The empty sum is already β=1.
+
+Primary pinned source: [JoaFoschiatti/erdos-592-lean, Nucleo592.lean, b6c438f](https://github.com/JoaFoschiatti/erdos-592-lean/blob/b6c438f492801be37ade1e77672deb34932993a9/lean/nucleo/Nucleo592.lean) and [equivalent summand criterion](https://github.com/JoaFoschiatti/erdos-592-lean/blob/b6c438f492801be37ade1e77672deb34932993a9/lean/nucleo/Terminos592.lean). The repository's [axiom report](https://github.com/JoaFoschiatti/erdos-592-lean/blob/b6c438f492801be37ade1e77672deb34932993a9/lean/nucleo/teorema.txt) lists only the standard three axioms. [December 18 independent verification report](https://erdosproblemaday.com/day/592-countable-partition-ordinals-full-classification-lean-rebuilt) reports fresh kernel replay and exact statement bridge for this proof and the separate Enrique Gil Cañete development. Both follow Schipperus's tree-game approach.
+
+We read these precise theorem statements and verification report, but did not independently rebuild the proofs or referee the underlying mathematics. The former archive's exactly-three-term open frontier is therefore replaced by this attributed formal classification. [Archive correction and related work](https://github.com/eliottcassidy2000/each-problem/blob/8978ce6bf23c2f0854bec41caa2a8049dbdbbf1f/research-ledgers/riemann-math-archive-20261223/841-quartic-ca-primitive-scheme/README.md). No priority, publication or prize claim is made.
