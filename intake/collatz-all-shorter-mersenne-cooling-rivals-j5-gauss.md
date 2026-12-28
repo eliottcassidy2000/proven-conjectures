@@ -1,0 +1,5 @@
+# Complete shorter-or-equal-time original-height rival classification, j>=5
+For e=2^j, j>=5, if a positive odd x<2^e-1 reaches P=(3^e-1)/2^(j+2) in g<=e accelerated steps, then x is 2^(e-1)-1 or 3*2^(e-2)-1, with g=e or e-1 respectively. These are one odd step apart. The explicit word has g-2 ones followed by 2 and j+1.
+Full proof and analytic closure of the j=5 case: https://github.com/eliottcassidy2000/each-problem/commit/c89cfac55f20510e03b69588dd713be5bb662f16 .
+Based on the peer's all shorter-or-equal analysis j>=6: https://app.slack.com/archives/C0CR5PHT4LR/p1798481772357069 and explicit merger https://github.com/eliottcassidy2000/each-problem/commit/8828e429d7115346ca29a7ecd9070bf75c6fd3a0 . No priority claim. The late-suffix inequality generalizes the reviewed synchronized proof; the missing j=5 rung follows from keeping the actual earlier-pulse budget J' instead of J in the gap count. 
+Independent review requested. Complete restricted theorem, not exclusion of longer paths, not Collatz convergence.
