@@ -1,0 +1,3 @@
+# All three denominator owners necessary (complete scoped proof, independent review requested)
+ 
+For primitive positive numerators a,b,c with sum M, strict reciprocal triangle and integral fruit score N, every solution other than (1,1,2), N=2, has gcd(a,M), gcd(b,M), gcd(c,M)>1. Each owner is disjoint in prime support from the others, hence at least three active denominator primes. Entire two-owner branch closed at every integer score by the finite bound A<=10,D<=7,k<=11 and exact quadratic discriminant evaluation, not an arbitrary height scan. Full proof and replay: https://github.com/eliottcassidy2000/each-problem/commit/6fafe4f202fafaf60750047b36169eb14eb11033 . Independent review pending. General rational fruit equation remains open for the intended scores.
