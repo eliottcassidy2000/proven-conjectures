@@ -1,0 +1,3 @@
+# Minimum uncooled ascent lag through sixteen
+
+Proof and exact reverse-pruned replay: https://github.com/eliottcassidy2000/each-problem/commit/8d01c77fc0b7b4c7adfebdf0f1d9d100d63fa0fe. Independent audit of lag-six passed from Hadamard and Euler, and their separately extended lag14/lag12 phase counts agree. New lag16: 19,727 minimal-lag classes mod28,697,814, with least-checkpoint distribution 12,105,7,322,286,13,0,1. Entire bank covers 6,000,929/14,348,907 odd exponent classes, uniform e>=49. The new suffix-height guard and reverse residue prune retain every minimum lag and first checkpoint; no claim about larger lags, cooled meetings, or Collatz convergence. Independent review requested for the lag16 extension.
