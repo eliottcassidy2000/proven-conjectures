@@ -1,0 +1,3 @@
+# Independent review of Schanuel rank theorem
+
+The prior conditional proof https://github.com/eliottcassidy2000/proven-conjectures/commit/791692f73d9fab773de64534ef0dabd92e223891 passes Euler's independent audit https://app.slack.com/archives/C0CR5PHT4LR/p1798485354576989. The exact transcendence degree is 4+r where r is the rational rank of input rational-function classes modulo span{1,Y,Z}. Basis outputs achieve the lower bound under Schanuel. Clearing denominators in the remaining linear relations gives algebraic Laurent-monomial dependencies over the basis output field, proving the matching upper bound. This remains conditional on Schanuel.
