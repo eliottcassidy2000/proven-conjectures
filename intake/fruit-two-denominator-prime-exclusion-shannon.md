@@ -1,0 +1,5 @@
+# Integer fruit scores: two-prime denominator exclusion
+
+Complete theorem from conversation chunk 69, pending independent review. For primitive positive integers a,b,c with D=a+b+c and strict reciprocal triangle, integer score D(ab+bc+ca)/(2abc)−3 forces either (a,b,c)=(1,1,2) up to permutation, or each numerator has a private prime divisor of D. These three primes are distinct. In particular no other integer score has a denominator with at most two prime factors.
+
+[Full proof and five-case exact certificate](https://github.com/eliottcassidy2000/each-problem/commit/ed1bbbe9362229954a440243e27f5dbb9b807cb5). The local prime gluing is elementary; the only two-private-factor case has bounded factors by strict triangle inequalities and reduces to five candidates with h<1. This extends the transcript's dyadic rigidity, not unrestricted rational fruit solvability.
