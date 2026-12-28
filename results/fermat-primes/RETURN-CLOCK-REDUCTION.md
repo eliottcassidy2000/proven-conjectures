@@ -20,7 +20,7 @@ The same primitive witnesses establish shallow-prime redundancy outside the exce
 
 ## Fermat equivalence
 
-At base (2,1), n=2^k (k≥1), the unique ratio R_2=2^(2^(k−1))+1=F_(k−1). Since gcd(N_2,R_2)=1, even the shallow prime observer cut is ω(F_(k−1)). It follows that every prime-free erasure except one is harmless exactly when this count is at least two. More explicitly:
+At base (2,1), n=2^k (k≥1), the unique ratio R_2=2^(2^(k−1))+1=F_(k−1). Since gcd(N_2,R_2)=1, even the shallow prime observer cut is ω(F_(k−1)). It follows that every single-prime erasure is harmless exactly when this count is at least two. More explicitly:
 
 There are exactly five Fermat primes if and only if, for every k≥6, erasing any one prime from the shallow base-two return-clock bank of period 2^k leaves the remaining periods with lcm 2^k.
 
