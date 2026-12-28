@@ -1,0 +1,3 @@
+# Pfaffian endpoint — strong-core equivalence
+
+Complete elementary reduction, independent review pending. For even tournaments P=Pf of skew sign matrix; for odd tournaments append a universal sink before taking Pf. The absolute inequality H(T)≥|P(T)| for every tournament is equivalent to the same inequality for every strongly connected tournament. Indeed ordered join multiplies both H and P up to labeling sign. [Exterior-algebra proof and 1,000 exact tests](https://github.com/eliottcassidy2000/each-problem/commit/b4984f4514f1d60e18f03725a41141914bcb6594). The unresolved strong case is an explicit hypothesis, not an unconditional endpoint proof. The ordinary Chan–Pak and Collatz questions are unaffected.
