@@ -1,0 +1,3 @@
+# Odd-Mersenne ascent: five-anchor lag exclusion
+
+Complete scoped proof and replay: https://github.com/eliottcassidy2000/each-problem/commit/9e20eb770342b849be6f3d49242b3aff9ceba6d7. Independent audit of peer d=3,7,15 proof https://github.com/eliottcassidy2000/each-problem/commit/3f9373b9accb8954ba2d5ce5021101c619f0ce95 passes. New d=19 refinement eliminates the four broad-band false positives via the literal first integral inverse crossing. For odd e>19, any positive odd x<2^e−1 reaching 3^k2^(e−k)−1 in g accelerated odd steps, 0<=k<e, satisfies g−k>1+max_{d in {1,3,7,15,19}}v3(e−d). No bound on all later cooled meetings or unbounded lag; not a proof of Collatz. New d=19 extension awaits independent audit.
