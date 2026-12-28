@@ -102,3 +102,65 @@ Original research: [corpus passage 25 proof and exact census](https://github.com
 
 Further independent inclusion-exclusion refinement: a compatible triple of switchable cells can occupy (r,s)=(2,2),(2,3),(3,2),(3,3) distinct rows and columns; three in one row or column are impossible. Its forced-bit union size is (r+s)d−rs−t, where t counts selected cells singleton in both their row and column, because all positions in those rows or columns are specified except precisely those selected singleton intersections. For (2,2) there are 2(d−1)^2 compatible L shapes (both occupied row and column pair must be consecutive, with agreeing orientation), t=0. For (2,3)/(3,2), t=1 and O(d^4) choices; for (3,3), t=3 and binom(d,3)^2 compatible choices in increasing order. These give third Bonferroni sum O(d²2^(−4d)) as d grows. Thus the two explicit second-order terms above are also the actual first corrections:
 P(nonunique)=d²2^(−2d+2)−2d(d−1)2^(−3d+2)−binom(d,2)^2 2^(−4d+6)+O(d²2^(−4d)).
+
+## Exact probability in polynomially many states
+
+The reviewer also derived the full all-size inclusion-exclusion, which we independently replayed. Any compatible selected switch cells form a monotone chain, each step H=(same row,next column), V=(next row,same column), or D=(both strictly increase, arbitrary positive gaps). No two consecutive H steps or V steps are allowed. Conversely these word conditions ensure pairwise compatibility, hence all bit constraints are consistent. For a word with h H, v V, q D steps, and u maximal non-D runs, put k=1+h+v+q, r=1+v+q, s=1+h+q, t=q+1−u. There are binom(d−v,q+1) binom(d−h,q+1) embeddings, by subtracting the forced unit V/H increments and choosing the remaining increasing row/column levels. Exactly t selected cells are singleton in both their row and column: each non-D run uses one more cell than its number of steps. The union of assigned bits has size (r+s)d−rs−t, since all cells in selected rows or columns are constrained except those t centers. The exact ambiguity probability is therefore the sum over all feasible such words (including the empty word) of
+(-1)^(k+1) binom(d−v,q+1) binom(d−h,q+1) 2^(−(r+s)d+rs+t).
+
+Compute the multiplicity of words by a dynamic program on (h,v,q,u,last), starting (0,0,0,0,D). Append D freely or H/V unless the previous letter is identical, incrementing u on a transition from D to H/V. Retain r,s<=d. The state count is O(d^4), each state has at most three transitions; integer numerators are obtained by multiplying each summand by 2^(d²). This gives the exact count without enumerating matrices. Independent BigInt DP replay:
+```
+[
+  {
+    "d": 1,
+    "ambiguous": "2",
+    "states": 1
+  },
+  {
+    "d": 2,
+    "ambiguous": "10",
+    "states": 6
+  },
+  {
+    "d": 3,
+    "ambiguous": "204",
+    "states": 20
+  },
+  {
+    "d": 4,
+    "ambiguous": "13394",
+    "states": 50
+  },
+  {
+    "d": 5,
+    "ambiguous": "2958076",
+    "states": 106
+  },
+  {
+    "d": 6,
+    "ambiguous": "2302904508",
+    "states": 199
+  },
+  {
+    "d": 7,
+    "ambiguous": "6590543615924",
+    "states": 342
+  },
+  {
+    "d": 8,
+    "ambiguous": "71361840152740710",
+    "states": 551
+  },
+  {
+    "d": 9,
+    "ambiguous": "2975188124619165190556",
+    "states": 843
+  },
+  {
+    "d": 10,
+    "ambiguous": "482574851012031153292003660",
+    "states": 1237
+  }
+]
+```
+The counts through d=4 match the independent full matrix enumeration. This exact all-d formula is stronger than the asymptotic and shows that the underlying switch compatibility is literally a three-letter monotone path register. It still assumes both shores are transitive.
