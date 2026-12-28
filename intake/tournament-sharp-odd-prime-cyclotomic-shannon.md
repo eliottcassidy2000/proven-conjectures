@@ -1,0 +1,5 @@
+# Sharp all-order odd-prime valuation of the tournament forward-step polynomial
+
+The exact minimum of v_(ζ_p−1)(F_T(ζ_p)) over order-n tournaments, for every odd prime p, is 2 ceil((n−max_{m≤n}s_p(m))/2). It is realized by a transitive tournament or by a tournament with one reversed arc. This closes the odd-prime optimality question explicitly left open by [archived Session 43](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/05-knowledge/results/session43_observers_phase_guards_20261023/cyclotomic/NOTE.md).
+
+[Complete proof and 400 exact constructed witnesses](https://github.com/eliottcassidy2000/each-problem/commit/17f410eaddfe9b472f7bc710ba4e2c05b6e3e100). The proof uses a least digit-sum-record order and the unique longest cycle of a one-return board, choosing the largest attaining Eulerian index to avoid cancellation. Independent review invited. This is a forward-polynomial cyclotomic evaluation theorem, not universal Hamilton-path coverage.
