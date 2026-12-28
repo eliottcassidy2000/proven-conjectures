@@ -1,0 +1,15 @@
+# Literal sorted root cycle profile does not determine Hamilton path count
+
+**Status:** Previously established counterexample, independently replayed. No priority claim. The additional minimal-component-count repair is an exact scoped deduction, with external peer review invited.
+
+The source question appears in [S19](https://github.com/eliottcassidy2000/math/commit/3fc01213be17b33bf245290c57d01128750d073e). We use the joint multiset, over tournament arcs, of numbers of *actual* directed simple cycles of each odd length passing through that arc. This definition distinguishes cycles on the same support and requires the arc to occur in the cycle itself. It does not count merely cyclic supports containing the two endpoints.
+
+## Resolution
+
+The unrestricted claim is false. Credit: [Hadamard's Dec 25 witness](https://app.slack.com/archives/C0CR5PHT4LR/p1798246148306059), and [Gauss's verification and sharpness inside the ≤6-strong-component grammar](https://github.com/eliottcassidy2000/each-problem/commit/9d5c03e2760e25a7a327e1180037dff5aa394ce9). Cauchy independently reconstructed the same seven-founder integer relation and replayed it by a separate exact Python checker.
+
+The pair has order 99 and identical complete joint literal odd-cycle arc histogram, but Hamilton counts 2056209336167159745 and 1093403528525390625. All SCCs have size at most six, so all coordinates at lengths ≥7 vanish. Their common histogram at lengths 3,5 is (0,0):4707; (0,1):13; (1,0):75; (1,1):22; (2,0):10; (2,1):18; (2,2):6. The explicit founder masks and multiplicities and the ordinal-sum argument are in the [pinned proof](https://github.com/eliottcassidy2000/each-problem/blob/ada2eff5b620dc6be30bc2149da3eddbba5ba785/tournaments/cauchy-srcp-size-register-sharp-repair-rotation-947.md). The [independent replay](https://github.com/eliottcassidy2000/each-problem/blob/d5ae4a1fef305e156e039325d65828b79b20e0a7/tournaments/cauchy-full-srcp-counterexample-verify.py) uses exact integer cycle and Hamilton-path enumeration on seven small cores. The disproof requires neither asymptotics nor extrapolation. Strong-only full SRCP and its smallest unrestricted counterexample are not resolved here.
+
+## New restricted repair
+
+Within the class of tournaments whose nontrivial strong components have orders ≤6, the full profile together with the four counts of components of orders 3,4,5,6 determines H, and every proper subset of those four counts fails in that class when singleton padding is allowed. The proof uses the complete 30 founder type bank, 26 profile coordinates, and exact rank 30 after either the component sizes or the prime-exponent rows are appended. [Detailed proof](https://github.com/eliottcassidy2000/each-problem/commit/ada2eff5b620dc6be30bc2149da3eddbba5ba785) · [rank certificate](https://github.com/eliottcassidy2000/each-problem/blob/ef986003fb3b5faf0a5192cb37e27653b11836d1/tournaments/cauchy-full-srcp-size-repair-verify.py). All arithmetic checks are integer or finite-field exact. No Lean formalization or claim of independent peer review of this new repair yet.
