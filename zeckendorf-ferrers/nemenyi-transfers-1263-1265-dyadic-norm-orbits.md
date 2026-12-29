@@ -1,0 +1,38 @@
+# Exact all-dyadic orbit register for the golden shift
+
+The user-supplied corpus at lines 5951–6300 relates the Fibonacci shift A(x,y)=(x+y,x) to the three binary characters X,Y,XY, which cycle among the nonzero binary states. Extend the literal signed golden norm chart to every modulus 2^k.
+
+Let Q(x,y)=x²-xy-y²; Q(A(x,y))=-Q(x,y). A primitive dyadic vector means at least one coordinate odd (equivalently Q odd).
+
+**Theorem.** On primitive vectors mod 2^k, k>=2, every orbit of A has period 3·2^(k-1). It is classified exactly by the unordered pair {Q,-Q} mod 2^k together with one mod-four bit defined as follows. Apply the unique A^j, j in {0,1,2}, sending the parity to (1,0). Then mark b=(x+y mod4) in {1,3}. Every possible pair of an odd norm-sign class and a mark occurs exactly once as an orbit. At k=1 there is just one primitive orbit.
+
+Proof of period. A³=I+2A and A⁶=I+4(2A+I), both displayed deviation matrices invertible mod2. Squaring I+2^t B with t>=2 gives I+2^(t+1)(B+2^(t-1) B²), again with invertible displayed B. Multiplication by an odd power preserves that first valuation and invertibility by the binomial expansion. Hence for any nonzero integer s, A^(3s)-I is 2^(1+v2(s)) times an integral matrix invertible mod2; negative s follows by invertibility of A. A^m cannot fix primitive parity unless 3|m. Thus the smallest positive fixing exponent mod 2^k is 3·2^(k-1), simultaneously for all primitive vectors.
+
+The mark is invariant: the parity alignment is unique mod3, and whenever its exponent wraps around, one applies A³ to a vector with x odd,y even. The new sum is 5x+3y≡x+y mod4 since 4x+2y≡0. Q changes sign every shift. There are 3·2^(2k-2) primitive vectors and hence 2^(k-1) distinct orbits. The odd norm-sign classes number 2^(k-2), and each has two possible marks. Both marks occur at each odd norm value: mod4, for Q=1 use (1,0),(3,0), and for Q=3 use (3,2),(1,2); their marks are respectively 1 and 3. At later dyadic stages, a chosen vector can be lifted to either next norm digit by toggling y by 2^k, since derivative -x-2y is odd. This preserves the mark, proving existence for every norm and mark. Counting proves uniqueness of each orbit. The singular vector strata follow by extracting the highest common power of two, applying the theorem to the reduced primitive vector. Zero is fixed.
+
+This is an exact statement of what the three XOR signs discard: at the first lifted rung there is a new persistent mark, and at subsequent rungs the unordered signed norm plus that one mod4 bit is already complete. It is not enough to read only the norm or only the parity tetrahedron. For Fermat primality, the three quadratic character signs can similarly be a joint product without a single primitive factor, but the current orbit theorem concerns only the Fibonacci matrix, not the factorization of Fermat numbers.
+
+The arithmetic mechanism is reminiscent of the actual dyadic order of 2 at Fermat divisors: in both cases the first marked valuation controls lift depth, rather than numerical geometry implying a primality cutoff.
+
+---
+
+# Exact hexagon crossover is not 120 degrees
+
+Source: [S20d](https://github.com/eliottcassidy2000/math/commit/4097bef826de75ffbd22507fe748927f8c561a5c). For graph independent-set polynomials P=I(P6)=1+6z+10z²+4z³ and C=I(C6)=1+6z+9z²+2z³, put z=exp(iθ), c=cos θ. Exact autocorrelation expansion gives |C|²-|P|²=-31-56c-26cos(2θ)-4cos(3θ)=-(4c+5)(4c²+8c+1). On c in [-1,1], the unique equality is c=-1+sqrt(3)/2; hence the crossover occurs at θ=arccos(sqrt(3)/2-1)=97.6993299464 degrees, not 120. C/P moduli are smaller before, larger after, with symmetry θ->2π-θ. The archived sample at 120 was merely already on the far side. At z=i, squared magnitudes 80 and 85 agree with the old numerical ratio. Separately, true logarithmic-fugacity susceptibility is variance: Var_x N=xI'/I+x²I''/I-(xI'/I)². At x=2 it is 2076/4225 for C6, 3756/7225 for P6, so the qualitative variance ordering is correct but the archived I'/I is mean divided by x, not variance. This supplies exact angular and response thresholds rather than a physical chemistry claim.
+
+---
+
+# Root-distance sign correction and exact two-fugacity response bounds
+
+Source: [S20e](https://github.com/eliottcassidy2000/math/commit/74c0d058f65999610a9273197c50b7bfed6d5aed). For any positive-coefficient polynomial I with I(0)=1 and real roots -a_j<0, factor I(x)=product(1+x/a_j). Then for each x>0 the normalized occupancy distribution is exactly the sum of independent Bernoulli variables with probabilities x/(a_j+x); this follows from I(tx)/I(x). Therefore I(2)/I(1)=product((a_j+2)/(a_j+1)) lies strictly between 1 and 2^d if d>0. Moving a root towards zero increases the normalized factor, but it decreases the *raw* distance 2+a_j; the leading coefficient changes, so the archived root-distance monotonicity has the sign reversed. For even complex-root cases and nonnegative coefficients, log I(e^u) is convex with derivative mean occupancy and second derivative variance. Jensen gives I(2)/I(1)>=2^E_1 N, with equality only for concentrated occupancy; also <=2^E_2 N by the upper tangent bound. Mahler measure is |leading coefficient| product max(1,abs(root)), not inverse root modulus. The identity H=I(2) applies only for the odd directed-cycle packing polynomial, where distinct directed cycles on one support must be counted separately, not an undirected support approximation. Real-rootedness of a general tournament cycle-conflict polynomial is not implied by the six-site example.
+
+---
+
+# Exact score-only ambiguity and named odd-cycle correction through six sites
+
+Source: [S20f](https://github.com/eliottcassidy2000/math/commit/229c0aba90fb5ba82365436a69cc455404a20088). Triangle count c3=binom(n,3)-sum binom(s_i,2) is score-determined and the score-only base H0=1+2c3=1+sum_{i=0}^{n-1}i²-sum_i s_i². The full H=H0+2c5+4d2 through n6 uses every directed cyclic order on each five-set (up to cyclic rotation, not reversal), and d2=unordered pairs of disjoint directed triangles. Independent exhaustive replay: all 1024 masks at n5 and all 32768 at n6 satisfy this corrected identity, with zero errors. Maximum *within sorted score class* spreads are 4 at n5, scores (1,2,2,2,3), masks12 and40 with H11,15; and 14 at n6, scores (1,2,2,3,3,4), masks24 and144 with H23,37. Mask convention increasing (i,j), i<j, bit1 means i->j. To replay enumerate all masks, obtain scores row sums, DP for Hamilton paths by subset/end, triangles by both cyclic orders, each five-set by fixing its least site first and permuting other four, and disjoint triangle pairs by disjoint supports. Group by sorted scores and compare min/max. In any order reversing arc a->b changes c3 by s_a-s_b-1 evaluated before reversal; thus the base is neutral iff s_a=s_b+1. The remaining cycle correction is not controlled by that scalar neutrality; the finite spread shows scores are inadequate even with n5. No all-order regular extremizer follows.
+
+- Exact hexagon crossover is not 120 degrees: https://github.com/eliottcassidy2000/each-problem/commit/dd0b97ffa4bc7d1712250f16ce95190c19516702
+- Root-distance sign correction and exact two-fugacity response bounds: https://github.com/eliottcassidy2000/each-problem/commit/a1fa6d2b6dce78cce10dbd7f470dd243ee1ebbff
+- Exact score-only ambiguity and named odd-cycle correction through six sites: https://github.com/eliottcassidy2000/each-problem/commit/00d6fa3aa96c26e8a404133390b2ae614c36d9ac
+- Dyadic norm + mark theorem: https://github.com/eliottcassidy2000/each-problem/commit/28b8bf02870f2798b3cd06f817d62156308cd2f5
