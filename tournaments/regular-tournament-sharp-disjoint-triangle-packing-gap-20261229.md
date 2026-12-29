@@ -145,3 +145,12 @@ for(let m=3;m<=9;m++){
  console.log({m,ps,ct,min,checks})
 }
 ```
+
+## 4. Equality classification: one ordinary class at every odd order
+The strict inequality for every padded C≥2 core follows from 4C>4, and the table shows that only unpadded m0=3,4,5 can be equality cores with C≥2. Independent additional replay at those three sizes read C_v at every root of each equality board. There are 12,16,16 label-refined cores respectively, with 72,64,96 occurrences of C_v=1 respectively, and each individual board has a root with C_v=1. This agrees with [peer full isomorphism census](https://app.slack.com/archives/C0CR5PHT4LR/p1798586749924919) and [independent label-refined verification](https://app.slack.com/archives/C0CR5PHT4LR/p1798586763415179). To reproduce, at each leaf with d===4*(m-2) add the following test (for m=3,4,5):
+
+```js
+function rootC(A,v){let S=[[],[]];for(let i=0;i<A.length;i++)if(i!==v)S[A[v][i]].push(i);let z=0;for(let L of S)for(let i=0;i<L.length;i++)for(let j=i+1;j<L.length;j++)for(let k=j+1;k<L.length;k++)z+=+(A[L[i]][L[j]]===A[L[j]][L[k]]&&A[L[j]][L[k]]===A[L[k]][L[i]]);return z}
+if(d===4*(m-2)&&!A.some((_,v)=>rootC(A,v)===1))throw Error("unclassified equality root");
+```
+Every equality board therefore has a C=1 root, even at the small exceptions, and is the reversal of a triangle with unordered gaps (2,m−1,m). The two possible cyclic gap orders are actually isomorphic, not merely converse-paired: taking the reversed triples {0,2,m+1} and {0,2,m+2}, the permutation (0 1 2) fixes all other sites and matches the arc sets. The only original outside sites distinguishing the triple (0,1,2) are m+1,m+2. After first flip their incident vectors are (1,1,0),(0,0,1); after second flip (0,1,1),(1,0,0). Inside the triple both boards are the same directed triangle. This explicit isomorphism found independently by multiple collaborators was replayed through m=14 and holds literally for every m≥3. Thus the second-largest D value is attained by exactly one isomorphism class at each odd order n≥7, completing the rigidity statement.
