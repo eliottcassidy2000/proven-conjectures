@@ -1,0 +1,2 @@
+# Named commutator-energy reconstruction
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/b730756f01ecdfa417e7ffa78f503080069bf90f). In so(n) the elementary skew-axis double-adjoint energy diagonal is d_u+d_v−2I(uv). The named entries invert the support for n>=3,n!=4, by row and total sums. At n=4 star and triangle give the same constant diagonal. This is a restricted exact inverse, not arbitrary spectral reconstruction.
