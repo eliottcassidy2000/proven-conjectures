@@ -1,0 +1,7 @@
+# Absolute tournament H2 vanishing reduces exactly to prime tournaments
+
+**Proved implication and equivalence, both distinct-vertex and regular path conventions, integral and all fields.** Deleting any vertex inside a proper nontrivial homogeneous module has relative H2=0, hence the inclusion is surjective on absolute H2. Repeatedly delete such vertices to a prime induced tournament. Thus universal H2 vanishing is equivalent to its restriction to prime tournaments; any smallest counterexample is prime and strong (and in the regular convention has H1=0).
+
+[Full module-cone proof](https://github.com/eliottcassidy2000/each-problem/commit/851284142495e083a16eb99fad449cb19b1e7780). The only nontrivial mixed legal quadrangle is locally the five-vertex module/cross cyclic chart with cone 013+203−420−401 and explicit boundary of 4123+4203+4013, differing only by transitive child faces. All other cones split into transitive tetrahedron boundaries. The proof uses the complete relative degree-two normal form, not Betti counts.
+
+[Further local obstruction reduction](https://github.com/eliottcassidy2000/each-problem/commit/f808c0bef85eb5bd0204ed329d8965d7c24103f5): the relative degree-two generating bank can be restricted to unique-apex cyclic triples and aligned checkerboards. Their remaining relations are open. This does not settle the prime case or assert other relative homology vanishes.
