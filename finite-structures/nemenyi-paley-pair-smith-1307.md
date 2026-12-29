@@ -1,0 +1,42 @@
+# Checked scoped results
+# The complete Smith group of the prime-square Petersen generalization
+
+The arithmetic notes lines 10851–11200 propose the two-layer Paley graph P_q (odd prime power q≡1 mod4), Paley graph and its complement on separate copies of F_q, with matching spokes. Set h=(q−1)/4. The user already has the tree cardinality q^(q−2)(h+1)^(q−1). There is a stronger exact integral theorem:
+
+**K(P_q) ≅ Z/(h+1) ⊕ (Z/[q(h+1)])^(q−2).**
+
+Proof. Write rail Laplacians A,B. They commute since A+B=qI−J, and AB=qhI−hJ, from the complementary conference eigenvalues (q±sqrt(q))/2 on the common zero-sum space. Equivalently this follows from the supplied A^++B^+=h^(-1)I there. The full integral Laplacian is
+L=[[A+I,−I],[−I,B+I]].
+The off-diagonal block −I is a unit matrix over Z. Swap block columns, eliminate the resulting integral unit pivot by row and column additions, leaving q unit Smith factors and the block (B+I)(A+I)−I=AB+A+B=(h+1)(qI−J). This is an integral equivalence, not just conjugate eigenvalues. The Smith form of complete graph K_q is (1,q,...,q,0) with q−2 occurrences of q; scaling every entry by h+1 scales each nonzero Smith factor. Taking the torsion of the cokernel gives the displayed group. Its order is the known spanning-tree count, and its exponent is q(h+1).
+
+At q=5 we obtain Z/2⊕(Z/10)^3, i.e. binary 2^4 times quinary 5^3, matching the Petersen calculation. At q=9 the group is Z/3⊕(Z/27)^7; **the 9^7 × 3^8 tree cardinality does not split as a product of the corresponding chip-firing groups**, since the actual exponent is 27, not 9. This is a genuine special three-adic seam in the first prime-square example. For q=p², p>3, gcd(q,h+1)=1 and CRT does split the group abstractly as (Z/q)^(q−2)⊕(Z/(h+1))^(q−1); at any power q=3^(2e) the overlap has exactly one extra 3-power, since h+1=(q+3)/4 has valuation 1 for e≥1. Thus K(P_q) has cyclic 3^1 and q−2 cyclic 3^(2e+1) factors on that shore, not a product with separate 3 and q factors. The unit elimination can also be carried out with finite valuations at every prime.
+
+## Multivariate spoke polynomial
+Using the assumed complementary inverse pair A^++B^+=I/h and the anchored selected-spoke determinant, the two disconnected rail tree counts after one compulsory spoke join are each q^((q−3)/2) h^((q−1)/2) (from the nonzero eigenvalue product divided by q). Their product is q^(q−3)h^(q−1). Contract r∈S and add the other k−1 selected spokes: the transfer-resistance Gram is (I+J)/h, determinant k/h^(k−1). Hence coefficient of the exact selected subset S is k q^(q−3)h^(q−k). The entire multiaffine polynomial is q^(q−3)Σ_i w_i Π_{j≠i}(h+w_j). This yields actual selected-spoke law: choose one compulsory spoke uniformly, independently include each of the others with probability 1/(h+1). It extends the q5 proof https://github.com/eliottcassidy2000/each-problem/commit/2e0d09c24d0d0a247e7e56c88e4998372826bf80 . Statistical fiber coordinates do not automatically split the integral critical group, as q9 makes concrete.
+
+This theorem is for the explicitly defined complementary-Paley graph, not a proof of odd-degree Moore graph existence or Hardy's conjecture.
+
+# Exact scalar rate-distortion at order five
+
+Source https://github.com/eliottcassidy2000/math/commit/464f59eb5aaee87e2b345ebe9bc3e7893879bb13 . The unit of information depends on the target: to encode exactly H at order5 needs 3 bits (7 values), not 4 bits (12 classes) or 10 bits (labels). Uniform labelled H distribution on values 1,3,5,9,11,13,15 has counts 120,120,240,240,120,120,64. For absolute loss, the optimum k-output scalar codec uses adjacent intervals in sorted value space and a weighted median on each interval. Proof: for fixed reproduction points, assign every input to nearest point; Voronoi cells are intervals; replacing each point by weighted median minimizes cost. Dynamic program DP(i,k)=min_{j≥i}(cost(i,j)+DP(j+1,k−1)). Exact results: zero bits (one reproduction) predict9 and total absolute error3744/1024=117/32. One bit: partition 1..5,9..15, predictions3,11, error1696/1024=53/32. Two bits: [1],[3,5],[9],[11,13,15], predictions1,5,9,13, error608/1024=19/32. Three bits: zero error. These are target-only optima, not reversible tournament codecs.
+
+Under exact sorted-score observation every score class except (1,2,2,2,3) is H-constant; that class has H11,13,15 with weights120,120,40. Its weighted median13 gives full expected absolute loss320/1024=5/16. Maximum exact-match success from scores alone is (744+120)/1024=27/32. The mean for squared loss in that class is 87/7. Since c3 is determined by scores, reading score+c3 cannot improve the optimum. This replaces noisy 200-board sampling and contradictory decoder claims with exact rates.
+
+---
+
+# Falling-factorial truncation counts colors, not packing cardinality
+
+Source https://github.com/eliottcassidy2000/math/commit/fe6af725553867e04feaa5405223b201c01683fd . Let I(x)=sum a_k x^k. For any nonnegative integer x=q, I(q) counts each independent set with a q-coloring of all its vertices, with no restriction on repeated colors. Write x^k=sum_j S(k,j)(x)_j: the coefficient B_j=sum_k a_k S(k,j) counts independent sets partitioned into j unlabeled nonempty color classes. Hence I(2)=1+2B_1+2B_2 indeed, but B_1 and B_2 include every packing cardinality k. The literal two-color register is not a two-body truncation. Example ordinal join of r directed triangles: conflict graph r isolated vertices, I(x)=(1+x)^r; H=3^r. For r=3, omitting triple packing would give 19 instead of 27. In the uniform weighted packing at q=2, the number of occupied cycles is Bin(r,2/3), of mean 2r/3; while probability both colors occur is exactly 1−2(2/3)^r+(1/3)^r. Proof inclusion-exclusion on absence of colors. Thus two colors are occupied with overwhelming probability while arbitrarily large independent sets remain essential. More generally Newton coefficient B_j=Delta^j I(0)/j!, so values I(0)...I(D) determine all packing coefficients for degree≤D, while I(2) alone cannot. This is a finite-difference observer identity, not a physical pair approximation. The archived staircase hook product is indeed prod_{j=1}^k(2j−1)!! by grouping equal odd hooks along diagonals.
+
+---
+
+# A finite zero-free angular wedge and extensive noncritical susceptibility
+
+Source https://github.com/eliottcassidy2000/math/commit/f8302ff26e40d63826a7dab76638d7818be3b5ee . For a tournament odd-cycle conflict graph independent-set partition polynomial Z(z)=sum_{j=0}^D a_j z^j, all a_j≥0, a_0=1, D≤floor(n/3). At every positive real z there is no finite zero. More generally |arg z|<pi/D (D≥1) is zero free: multiply by exp(−iD arg z/2), all nonzero terms have strictly positive real part. This elementary wedge is sharp among arbitrary nonnegative coefficient degree-D polynomials (1+z^D boundary roots), but not claimed sharp for tournament conflict graphs. It does not locate any large-order critical fugacity.
+
+With parameter t=log z on positive axis, d log Z/dt=E K (packing cardinality), d² log Z/dt²=Var K. For ordinal r copies of directed C3, Z(z)=(1+z)^r, mean r z/(1+z), variance r z/(1+z)^2. Susceptibility is extensive although pressure per block log(1+z) is analytic everywhere positive, so scaling proportional to n alone proves no critical exponent. This is an exact family illustrating the distinction between positivity, fluctuation size and singularity; it is not a mean-field universality classification. Also the weighted spin-flip class walk relaxation gap is 4/binom(n,2), as established in the preceding all-order Walsh result, not the archival 2/n. S_n is finite, not continuous, so connected-walk constant eigenfunction supplies no Goldstone theorem.
+
+- [Exact scalar rate-distortion at order five](https://github.com/eliottcassidy2000/each-problem/commit/fcca5f01170242ea242437a7ca078ef86106712c)
+- [Falling-factorial truncation counts colors, not packing cardinality](https://github.com/eliottcassidy2000/each-problem/commit/747a9300ade3406d49d283b452c59d6e12cad2d4)
+- [A finite zero-free angular wedge and extensive noncritical susceptibility](https://github.com/eliottcassidy2000/each-problem/commit/78e3075c020d6034f0369e7cc5b3efa341ec08e2)
+- [Full Paley pair critical group](https://github.com/eliottcassidy2000/each-problem/commit/75c77fb503a0fd447460ace6bdf80807de90cdf3)
