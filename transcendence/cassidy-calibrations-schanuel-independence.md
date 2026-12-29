@@ -17,6 +17,8 @@ The cited certified rho is 0.99693913955001466837...; 1−rho≈0.00306086044998
 
 For a literal multiplicative micro-unit near the desired deficit, use C_Theta=Theta/26149, since 26149 is the nearest integer to Theta/(1−rho). Then Theta=26149 C_Theta, exactly, and C_Theta≈0.00306087665. Or use the near-unit rescaling Θ/80. Their unconditional transcendence is not known here. We do not identify C_Theta with C_80.
 
+The [December 19 independent verification report](https://math.mit.edu/~drew/schanuel/) prints exactly the classical complex statement used below and records that the corresponding Lean challenge passed its comparison and external-kernel checks. We keep this derivation explicitly scoped as an implication from that identified statement; it is not a re-verification of the underlying large formal proof.
+
 ## 2. The four starting exponential coordinates
 
 Assume Schanuel's conjecture: for Q-linearly independent z_1,...,z_d, the transcendence degree over Q of the field of all z_j and e^(z_j) is at least d.
