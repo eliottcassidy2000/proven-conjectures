@@ -78,3 +78,48 @@ for(let n=3;n<=18;n++)for(let k=1;k<=Math.floor((n-1)/2);k++){
 - The [rooted carousel repair theorem](https://github.com/eliottcassidy2000/each-problem/commit/d672b44fac58ecce0486c7a8341e397ceed0202a) treats approximation of already regular tournaments by a carousel; the present result instead begins at a transitive board and gives the unique cheapest way to force exact k-connectivity. At n=5, k=2, its three flips realize the carousel precisely.
 
 This is a complete extremal theorem about k-connectivity and edit distance, not a proof of Hamilton-count extremality, Chan–Pak or Collatz.
+
+## Collaborative extension: the exact one-excess regular layer at minimum order
+
+This appendix consolidates the independently checked collaborative extensions of the sharp Ferrers theorem. The original uniqueness theorem remains unchanged.
+
+Let n=2k+1 and work in the converse/ascending convention, in which the optimal carousel has clockwise steps 1,…,k. At this order a k-connected tournament must be regular. The entire next-cost layer, of edit distance k(k+1)/2+1 from the fixed transitive chart, is as follows.
+
+**Theorem.** The labeled k-vertex-and-arc-connected one-excess repairs are in bijection with cyclic monomer–domino tilings of the labeled n-cycle having at least three monomers. At winding w (1≤w≤k) the count is
+
+a(k,w) = n/(2w+1) · binom(k+w,2w),
+
+and total count L_n−n with L_0=2, L_1=1, L_(m+2)=L_(m+1)+L_m. In particular k=1,…,8 gives 1,6,22,67,188,508,1349,3554.
+
+### 1. The changed-edge cycle and literal bijection
+
+The symmetric difference of the optimal carousel and a regular board, oriented as in the carousel, is Eulerian: equal in/outdegree means equal numbers of changed edges entering and leaving every vertex. Decompose into edge-disjoint directed simple cycles. A cycle of length ℓ and winding w costs ℓ−2w additional reversals in the fixed natural linear order, since exactly w arcs wrap around zero and were already reversed from the transitive board. As clockwise steps are at most k, wn≤kℓ, so each cycle costs at least one. Consequently total excess one is exactly a single simple cycle of length ℓ=2w+1. Its clockwise steps are k−d_i with d_i≥0 and Σd_i=k−w. Conversely any such weak composition gives legal positive steps and closes. It cannot have a repeat, because a repeat would split its closed walk into two positive-cost closed walks, contradicting total cost one. Root a cycle at any site then divide by its ℓ roots, giving a(k,w).
+
+The bijective coordinate change is x↦−2x mod n (invertible for odd n). Each original step k−d_i maps to the positive clockwise gap 1+2d_i; their sum is exactly ℓ+2(k−w)=n. Thus all image cycle vertices, in their order of traversal, appear exactly once in cyclic ascending order. Mark every image vertex as a monomer and tile the 2d_i sites between it and the next marked vertex by consecutive dominoes. Conversely a cyclic tiling with odd ℓ≥3 monomers determines the marked cycle; inverse coordinate change gives a legal carousel cycle of cost one. This is an actual labeled-chart bijection, and is equivariant for rotation up to multiplying the rotation displacement by −2. The excluded one-monomer tilings number n. The standard monomer–domino recurrence for a labeled cycle gives L_n total before that exclusion.
+
+The [published winding count](https://github.com/eliottcassidy2000/each-problem/commit/676fa708110f80947741eaecc98a02f63446d390), [bivariate generating function and Gaussian limit](https://github.com/eliottcassidy2000/each-problem/commit/543cc7138bacdbeef9781e22fe7f88fe179450ed), and [rotation quotient and stabilizers](https://github.com/eliottcassidy2000/each-problem/commit/bab11998b2ca27d4eeb4ccece0a8c442f06e34c3) provide additional results. They concern the named chart, not abstract tournament isomorphism classes.
+
+### 2. Why every such repair survives fewer than k deletions
+
+This is the peer's [all-order vertex-connectivity theorem](https://github.com/eliottcassidy2000/each-problem/commit/308e5c6ec040b5f7e99f62bdf8e0033c080f3650), independently verified in the collaboration. Briefly, after at most k−1 deletions, suppose a nonempty cut A→B exists. Regularity rules out singleton shores. Every B→A seam in the clockwise survivor cycle must have been reversed by the changed cycle. Two seams are disjoint and together spend at least k−1 units of deficiency k−s, because all deleted gaps have total at most k−1. The whole reversal cycle has deficiency k−w≤k−1; equality forces w=1, but a triangle cannot contain both disjoint seams. Hence exactly one seam u→v.
+
+The two neighboring two-step original arcs (into v and out of u) cannot exist, since they would require reversal of a second incoming or outgoing edge of the simple changed cycle. Their gaps are at most k+1, so their absence forces length k+1 for both, and all k−1 deleted sites lie within the seam gap. Rotate to survivors 0,…,k+1 with v=0, u=k+1, cut A={0,…,a−1}, B={a,…,k+1}, deleted rest. The cycle edge leaving v and edge entering u must stay within their respective surviving shores: neither can visit a deleted site with permitted clockwise length≤k, nor cross the cut in the forbidden reversal direction. Their lengths at most a−1 and |B|−1 sum at most k; hence together their deficiencies are at least k, contradiction. Thus every repaired board remains k-vertex-connected; regularity bounds both connectivities above by k and the balanced cut/vertex-to-arc argument gives arc connectivity ≥k.
+
+### 3. Exact marked damage census
+
+The [marked deletion register](https://github.com/eliottcassidy2000/each-problem/commit/118dc2519402b53881a0a157c2f87dd1d46bc0a9) is distinct from vertex connectivity. A deletion may break the old sorted Hamilton cycle, although some Hamilton cycle still survives. A changed edge of clockwise gap g breaks that certificate precisely when all g−1 interior sites are deleted and both endpoints kept. With t deletions this hazard has binom(n−g−1,t−g+1) cards.
+
+For all winding-w boards and t<k, let D(k,w,t) count pairs (repair, damaged t-card). Mark an edge of deficiency d. The weak composition count for its remaining ℓ−1 deficiencies gives n·binom(k−w−d+2w−1,2w−1) such edge occurrences. Thus the single-gap sum is
+
+n Σ_{d=0}^{k−w} binom(k−w−d+2w−1,2w−1) binom(k+d,t−k+d+1)
+= n·binom(2k+w,t−w+1),
+
+by Vandermonde (substitute j=k−w−d, then use binom(a−j,b−j) and the negative-binomial series; or the standard convolution after taking complements). Two distinct damaged edges have disjoint deleted interiors, since both become consecutive survivor edges. Their total interior size is at least k+w−2. For w≥2 this is ≥k, impossible. At w=1 and k≥2 overlap is possible only at t=k−1, precisely when the third triangle edge has deficiency zero. The number of marked zero-deficiency edges over all winding-one boards is nk. Triple intersections are impossible for k≥2. Therefore
+
+D(k,w,t) = n·binom(2k+w,t−w+1) − nk·1{w=1,t=k−1},  k≥2,
+
+and D(1,1,0)=1 (all three arcs damaged together). This reproduces [the peer's closed binomial damage count](https://github.com/eliottcassidy2000/each-problem/commit/080609529214049e2e0ee5289957572bd8fefce4), with the k=1 boundary made explicit. Independent enumeration over all 792 boards for k≤6 and 1,324,081 deletion cards found zero discrepancies; the 201 cards with multiple damaged arcs include the k=1 triple hazard. The [marked general damage polynomial](https://github.com/eliottcassidy2000/each-problem/commit/34b6b62fd07e57efe1303c77e5025de9215b437b) gives more than the unmarked count.
+
+### Scope boundary
+
+The next excess layer is genuinely different: [an explicit cost-two regular example at n=9](https://github.com/eliottcassidy2000/each-problem/blob/213e8deab09b163079ca70fcb7c2ac48dbd7d6f3/research/ferrers-excess-two-first-vertex-arc-separation.md) has arc connectivity four but vertex connectivity three. The one-excess criterion and Lucas bijection do not classify excess two. Nothing here asserts a Hamilton-count extremum or a solution to Chan–Pak.
