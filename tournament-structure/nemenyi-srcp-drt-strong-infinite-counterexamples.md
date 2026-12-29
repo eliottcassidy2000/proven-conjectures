@@ -1,0 +1,2 @@
+# SRCP(c3,c5) exact reconstruction conjecture refuted strongly
+[Explicit witnesses and proof](https://github.com/eliottcassidy2000/each-problem/commit/410ded1f16c4813547cee2308284e42b526a5910). Two DRTs of order19 have complete constant arc profiles (5,340), equal spectra and scores, but unequal Hamilton counts. Strong wrapping after arbitrary transitive suffix preserves the profile multiset and a strictly positive H gap at every order>=21. This is the stated 3/5 occurrence-count register, not a support approximation or a claim for all cycle lengths.
