@@ -1,0 +1,2 @@
+# Rooted pentagons form an integral cycle basis
+[Full proof](https://github.com/eliottcassidy2000/each-problem/commit/5a5a525992b36fcf2b45d5ed0f0af9d0d2ed2217). In diameter-two girth-five-or-more graphs, the BFS tree's chords are exactly one per rooted pentagon and give a Z-basis; its Gram has cokernel isomorphic to the grounded graph Laplacian. Conditional degree57 gives 89,376 basis cycles. This proves the switching-check theorem in all coefficients without assuming existence.
