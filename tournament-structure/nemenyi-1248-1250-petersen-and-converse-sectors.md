@@ -1,0 +1,46 @@
+# Exact compression scale of the k-nacci thresholds
+
+Source [S20c](https://github.com/eliottcassidy2000/math/commit/9a8fdee6d9b1a19376e7ab5827db9eaed5a47795). Let ρ_k∈(1,2) be the dominant real root of x^k=x^{k−1}+⋯+1, k≥2, and δ_k=2−ρ_k. Then δ_k=ρ_k^−k and the exact convergent series is
+δ_k=2 Σ_{j≥1} (1/j) binom((k+1)j−2,j−1) (2^(−k−1))^j.
+Indeed y=δ_k/2 satisfies y=z(1−y)^−k with z=2^(-k−1). Lagrange inversion gives the coefficients, and the positive branch is analytic for |z|<k^k/(k+1)^(k+1): the inverse of y(1−y)^k has first positive stationary point y=1/(k+1); the coefficients' radius also follows by Stirling. The evaluation lies strictly within this radius for k≥2 (at k=2 1/8<4/27; the ratio z to radius decreases with k, or compare at y=1/(k+1)). The small root gives the dominant ρ, not the spurious x=1 root of the multiplied polynomial.
+
+In particular δ_k=2^−k+(k/2)4^−k+[k(3k+1)/8]8^−k+O(k³16^−k). One uniform proof of the remainder for large k: on |z|≤c/k with c sufficiently small the implicit branch satisfies |y|≤2|z| by the contraction map y↦z(1−y)^−k on |y|≤2c/k. Cauchy bounds on y/z give the O(k³ z⁴) tail, uniformly when z=2^(-k−1). Thus threshold gaps asymptotically halve, and −log(δ_k)=k log2+O(k2^−k). The prior Cassidy ε≈0.00306086 falls strictly between δ_9 and δ_8; this is a scale comparison, not a definition of its transcendence or a theorem about “complexity temperature.” Finite independence polynomials are positive analytic for real fugacity>0, so these algebraic roots alone cannot establish a thermodynamic phase transition, a complexity-class separation, or a physical ground state.
+
+---
+
+# The continuous orientation cube and the graph quotient have different topology
+
+Source [S20ca](https://github.com/eliottcassidy2000/math/commit/2864ce3e9aa8cc9895102ec4e63e63d6e7f06aa7). There are three distinct geometric carriers: the finite set of tournament masks, the realized one-skeleton of their flip cube, and the full continuous signed-coordinate cube X=[−1,1]^M. The S_n signed-permutation action commutes with radial scaling x↦t x; thus X/S_n is contractible by an explicit equivariant contraction. Its open-cube global quotient orbifold has orbifold fundamental group S_n, since the open cube is simply connected and the action is faithful for n≥3. The discrete tournament set has groupoid mass Σ_C1/|Aut(C)|=2^M/n!, not ordinary vertex count nor the Euler characteristic of the full continuous orbifold. The weighted cell Euler characteristic of the full cube is χ(X)/n!=1/n!: barycentrically subdivide equivariantly so cells stabilize pointwise, and sum the orbit weights, which equals 1/n! times the ordinary cell sum.
+
+For the one-skeleton quotient, subdivide every edge at its midpoint to avoid edge inversions. Vertices are V_n original class orbits plus O_n midpoint orbits, while edges are T_n directed-transition orbits: a half-edge is determined by an endpoint and its incident actual edge. Therefore its underlying finite connected graph has
+χ=V_n+O_n−T_n=V_n−O_n+L_ex,
+free fundamental-group rank 1−χ=1−V_n+O_n−L_ex.
+Here L_ex is the number of exchangeable loops as in the corrected transfer 1242; unexchangeable loops and parallel edges are retained. At n=5, V=12,O=50,L_ex=12 gives rank27, whereas the simple quotient graph has rank30−12+1=19. Neither is a sphere; in particular the full cube's contractibility does not imply planarity of the simple flip metagraph. This is the precise topology distinction missed by the archived Seifert-fibration claim. The order-varying finite tiling fibers H/Aut are exact counts, not evidence that they form a locally trivial orbifold bundle.
+
+---
+
+# Converse merging retains exactly even Walsh grades
+
+Source [S20cb](https://github.com/eliottcassidy2000/math/commit/b3fa1f17509aa9754683b58a1d26e91967008c3e). Converse negates all arc signs, commutes with the vertex relabeling action and the labeled cube flip operator. On degree-j Walsh functions it multiplies by (−1)^j. Hence the physical Markov chain on converse-merged classes has precisely the even-j eigenvalues from transfer1246, with their original multiplicities, and retains the gap 4/M. The antisymmetric sector is exactly the odd Walsh degrees. Its functions vanish at self-converse classes and flip sign on each other pair; the restriction need not itself be a nonnegative Markov matrix.
+
+Choose one representative a per nonself-converse pair {a,a^op}. The induced antisymmetric matrix is Q_−(a,b)=P(a,b)−P(a,b^op); the symmetric matrix uses sums on paired target columns and single entries on fixed target columns. This follows by explicitly substituting f(b^op)=±f(b) in the original operator. Reversible weights in the merged chain are the sums of both orbit masses. Thus the difference of two named physical routes may be lost after the merge even though every remaining node is nominally fixed by converse; the missing channel is linear and exact.
+
+For n≥4 the first nonconstant odd invariant occurs at degree three, so the largest eigenvalue of the odd sector is 1−6/M. Degree one has no invariant by endpoint swap. At degree three the only surviving unoriented support type is the three-edge star: a disjoint edge factor admits an endpoint swap that reverses one sign, a triangle admits a reflection with odd sign, and a 3-edge path admits reversal with odd sign; a star has symmetric leaves and its signs oriented away from the center have positive stabilizer. Its orbit sum is nonzero. Consequently the converse-odd gap is 6/M, not the same as the even gap. This gives an actual parity-resolved spectral hierarchy. It concerns the weighted random flip operator, not the unweighted merged graph or a claim about chromatic blue/black edge fractions.
+
+---
+
+# The Petersen threefold and pentagonal observers share exactly one fifth of the nonconstant energy
+
+Source: user-supplied convo.md lines 4201–4550, the A5 tetrahedral/Petersen subgroup passage. Work on the real ten-dimensional space of functions on unordered pairs of five labels. Take r=(0 1 2), s=(0 1 2 3 4); their invariant projections are P3=(I+r+r²)/3 and P5=(I+s+⋯+s⁴)/5. They are orthogonal projectors in the uniform inner product. The 3-action has orbits of sizes 1,3,3,3; the 5-action two size-five orbits. These are exactly the rooted ternary branches and the two pentagon rails of KG(5,2).
+
+**Theorem.** P5 P3 P5 has eigenvalues 1,1/5,0 (multiplicities 1,1,8). The intersection of the two invariant spaces is just constants. Their joint invisible space has dimension five. Thus alternating the two observations erases the sole nonconstant pentagonal contrast by a factor of 1/5 per complete cycle, and the angle between the nonconstant invariant axes/subspace has cosine 1/sqrt5.
+
+Proof: let f=+1 on the five adjacent pairs of the natural pentagon and −1 on its five diagonal pairs. Then P5-space is spanned by 1 and f, ||f||²=10 in the counting inner product. The four r-orbits are {3,4} (singleton, sign+), the three pairs in {0,1,2} (two plus, one minus), the three pairs connecting 3 to {0,1,2} (one plus, two minus), and the analogous three for 4 (one plus, two minus). P3 f is therefore 1 on the singleton, +1/3 on the internal triple, and −1/3 on each of the last two triples. Its squared norm is 2, so <f,P3f>/||f||²=1/5. P3 preserves constant and zero-sum parts separately, yielding the exact compressed operator. A vector fixed by both projections has eigenvalue1 in this compression, hence is constant. The orthogonal complement of their sum has dimension 10−(4+2−1)=5, precisely the simultaneous kernel. For any other order-three cycle against a fixed pentagon, its two fixed labels are either adjacent or diagonal; the dihedral action of the pentagon reduces these to two cases. Multiplication of labels by 2 interchanges adjacent and diagonal rails and negates f, leaving the energy ratio unchanged. Thus the fifth loss is independent of the relative chosen triangle vs pentagon.
+
+The group-level narrative behind this calculation is exact: the pair geometry is the Petersen graph, and the order-three parent action and order-five rail action are different projections of one space. The 1/5 here is a retained energy, not the integer five counting Fermat primes. No Pollock, Hardy, or Fermat-prime classification follows. The comparison to the earlier dyadic projection or spinor reset would require a physical map to these two specific subgroup averages.
+
+
+- [Exact compression scale of the k-nacci thresholds](https://github.com/eliottcassidy2000/each-problem/commit/7a2a3563386568fb9c386252feab9ea730bd1566)
+- [The continuous orientation cube and the graph quotient have different topology](https://github.com/eliottcassidy2000/each-problem/commit/341636b70b48d8c30ca370fcc28710a07632441a)
+- [Converse merging retains exactly even Walsh grades](https://github.com/eliottcassidy2000/each-problem/commit/89a2a8939f4bb72191be416f6530410c2f1920d9)
+- [Corpus proof](https://github.com/eliottcassidy2000/each-problem/commit/389ad66a76097649fa14b24443b71ba1f48856dc)
