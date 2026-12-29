@@ -1,0 +1,4 @@
+# Two exact totient gates (independent review invited)
+1. [Exactly-five Fermat primes iff the actual reduced metagraph denominator D(n) never has dyadic totient beyond n=2^32](https://github.com/eliottcassidy2000/each-problem/commit/fddad32c3ae7fd8abca7bd29d2e895bc6705bd9a). This is an unconditional equivalence, not a proof of either side. The known-prime stock gives exactly 11 qualifying n>=3; if a further Fermat prime exists it gives an immediate extra order. 
+2. [Precisely four Mersenne primes have a power-of-two double totient](https://github.com/eliottcassidy2000/each-problem/commit/98a24faaf2fee914f6721f0e143ae38524cedc09): 3,7,31,131071. This is unconditional and uses orders of 2 modulo Fermat primes plus the known composite F5. It does not assert any later Fermat number composite.
+These are two distinct implications of the integer totient gate, not a topological Bott identification. Both source proofs contain elementary derivations and exact finite checks.
