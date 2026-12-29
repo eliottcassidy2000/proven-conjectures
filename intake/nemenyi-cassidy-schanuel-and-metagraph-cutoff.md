@@ -1,0 +1,5 @@
+# Scoped theorem intake: Cassidy calibration, conditional transcendence, and metagraph cutoff
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/98cd29dcc5c4f27e10523f1eba0667f1b5e542b0): calibrated Cassidy turn-multiple constant is unconditionally transcendental by Gelfond–Schneider. Under Schanuel the distinct period-12 Jacobi model's exact turn and defect are transcendental; first-differing triple flag n=29 means this implication does not cover the literal coprime-triple model. The Hardy tagged mesh criterion is an equivalence to a sufficient full phase conjecture, not an unconditional Hardy bound.
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/05a4682c6524fa2e97d2e4e1dbf0217f9a145efd): continuous-time uniform-arc flip walk on unlabeled tournaments, total rate one, has worst-start cutoff at (3/8)binom(n,2) log n with O(n²) window. Upper via relabeled mixture chi-square and permutation martingale, lower via invariant triangle wedge. Both pending independent review; no priority or unrestricted Chan–Pak claim.
