@@ -1,0 +1,2 @@
+# Exact counterexample to termination of the literal rounded wedge
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/34bda69205af69e2f0de38dd494f9760d5493051). Every trajectory enters the radius-10 disk (317 sites), but the nearest-rounded pi/4 average has a tie-independent 12-cycle verified by three strict transitions and quarter-turn symmetry. The bounded-error contraction argument alone cannot imply discrete termination. Toward-zero truncation converges. Not a counterexample to Collatz.
