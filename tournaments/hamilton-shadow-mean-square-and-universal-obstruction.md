@@ -1,0 +1,7 @@
+# Score shadow: Hamilton-specific theorem and universal counterexample
+
+The archived S101 conjecture holds for *expected* conditional variance in the uniform labeled tournament model. E Var(H|D)/Var(H)≤1/n+O(1/n²), whether D is named or sorted score data. The exact degree-two Walsh projection is D-measurable and has normalized explained variance 2(n−2)/(n(n−1)); compare corrected total variance 2/n−14/(3n³)+O(n⁻⁴). Conditional expectation is optimal L² predictor. [Proof and scope](https://github.com/eliottcassidy2000/each-problem/commit/2b259b10d6b2c8676ea07a5fbe3d1a75d5a46d42).
+
+The unrestricted S102 assertion that all global observables have the same compression bound is false. For a named triangle circulation, its variance is 3 and its conditional mean variance is O(log n/n) by independence, entropy and Pinsker. Thus expected residual variance fraction tends to one. In fact optimal reconstruction of the entire centered orientation matrix retains at most O(log n/n) of its variance; linear prediction retains exactly 2/n. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e4da14c74a32e06d8fc173b6871c43f46a86b9af). Labeled score entropy is (n/2)log₂n+O(n) [capacity proof](https://github.com/eliottcassidy2000/each-problem/commit/9b568cda6bc1384072b30c1fa1c23f08ab76e026).
+
+Neither statement implies pointwise exact Hamilton recovery, a privacy guarantee, or compression performance on other complete pairwise systems.
