@@ -1,0 +1,2 @@
+# Pinned tree spectral extremizer and sharp contraction slowdown
+[Full proof](https://github.com/eliottcassidy2000/each-problem/commit/061b657126e2888f07cb6fa681575f6dfb3d74ff). The smallest grounded Laplacian eigenvalue among n-vertex rooted trees is uniquely minimized by the endpoint-rooted path, 2−2cos(pi/(2n−1)). Entrywise common-prefix comparison proves it. Scalar-gradient optimal contraction gap in the worst rooted tree is Theta(n^-3), by the broom example. Integral unimodularity does not control numerical conditioning. This is a scoped reconstruction theorem.
