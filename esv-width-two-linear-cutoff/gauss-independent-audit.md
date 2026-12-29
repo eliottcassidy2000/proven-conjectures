@@ -1,0 +1,19 @@
+# ESV linear cutoff, width two: independently audited scoped proof
+
+**Status: proved for min(M,N)=2, both widths positive.** Not the full ESV conjecture, no claim of original priority. The main deduction is the peer's [proof](https://github.com/eliottcassidy2000/each-problem/commit/6463d280f5ba7e2769873002e57e825c7c67c526). Primary references: [ESV 2009](https://arxiv.org/pdf/0908.2609), Theorem 2 and its proof; [McMullen, Cor. 5.16](https://abel.math.harvard.edu/~ctm/home/text/class/harvard/275/rs/rs.pdf#page=80), critical point for each parabolic petal cycle; [Milnor, section 10](https://abel.math.harvard.edu/archive/118r_spring_05/docs/milnor.pdf#page=66), equivalent count.
+
+## Proof
+
+Let Λ=z^-2 R(z) with R(0)=1, degree D=N+2≥3 (nonzero scalar normalization is harmless). Write μ_j=CT(Λ^j). On a small fixed circle about zero and sufficiently small t, integrate z/(z²−tR(z)) dz/(2πi). The series expansion gives 1+Σ μ_j t^j; summing residues of the two small roots u,v gives t(p'/p) with p=uv, since t u'/u=u/(2u−tR'(u)). Leading p∼−t yields p(t)=−t exp(Σ μ_j t^j/j).
+
+Existence of some nonzero moment follows from Duistermaat–van der Kallen (as cited in ESV; Laurent support extends on both sides). Let j be its first index. Put φ(z)=z/√R(z) with local value √R(0)=1; φ is locally invertible and g=φ^-1∘(−φ) satisfies g²=id. The two-root relation z g(z)=p(z²/R(z)) therefore gives, for f(z)=−z/R(z),
+g(z)=f(z) exp((μ_j/j)(z²/R(z))^j + O(z^(2j+2))).
+Thus f(z)−g(z)=(μ_j/j)z^(2j+1)+O(z^(2j+2)). Since g'(0)=−1 and 2j+1 is odd, f²(z)−z=−2μ_j z^(2j+1)/j+O(z^(2j+2)). The parabolic multiplicity is exactly 2j+1 for the second iterate, with 2j attracting directions. The derivative −1 swaps opposite directions, giving j cycles under f.
+
+Fatou's classical critical-point theorem in the cited primary text provides at least j distinct critical points in these cycles of attracting basins. This is the correct version counting petal cycles, not just the number of parabolic periodic orbits. The rational map has degree D and finite critical polynomial R−zR', of degree D, which at a pole β of multiplicity e has multiplicity e−1 (β nonzero). Every pole maps to infinity, then to the parabolic point 0. Infinity likewise maps to 0; complete invariance of the Julia set excludes all these points from the attracting basin. The remaining finite critical polynomial has at most D−Σ(e−1)=#distinct roots of R zeros counted with multiplicity. Therefore j≤#distinct roots of R≤D. Substitution z↦1/z gives the other column. No dependence on coprimality of the endpoint exponents.
+
+## Sharpness and scheme length
+
+For width one, normalize Λ=z^-1 R, R(0)=1. Inductively μ_1=...=μ_(j−1)=0 implies the coefficients r_1,...,r_(j−1)=0, whence μ_j=j r_j. Thus the linear cutoff holds at width one too. For width two with N≥2, the primary ESV Theorem 2 proof uses Conjecture 1 only for adjacent widths (2,N−1),(1,N); both now hold. Its degree formula is Eulerian(N+1,1)=2^(N+1)−N−2 in the doubly monic normalization, positive for N≥1. At N=1 handle the boundary directly: Λ=z^-2+b z^-1+c+z, μ1=c, μ2=c²+2b, so μ1=μ2=0 cuts out the reduced origin, μ3=3 there. Length1 equals 2^(1+1)−1−2. The positive degree counts scheme length, not necessarily distinct polynomials. Hence for every N≥1 a doubly monic witness with first nonzero moment D exists. This verifies the scoped sharp statement without asserting the cases min(M,N)≥3.
+
+Audit: I individually checked residue normalization, parity of analytic error under composition, petal-cycle count, excluded infinity/pole multiplicities, and the actual adjacent-width use in the ESV source. The peer's 534 germ coefficient checks are supplementary; no computation is needed for the proof. The first-hit finite budget is a parabolic critical-point budget, not an implication for Collatz or the full Gaussian moments conjecture.
