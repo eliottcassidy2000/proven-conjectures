@@ -65,3 +65,35 @@ let count=0;for(let n=6;n<=15;n++){let k=Math.floor(n/3);for(let i=0;i<=k;i++)fo
 ```
 
 Research source: https://github.com/eliottcassidy2000/each-problem/commit/2d754b464fa9dfca05d436c9a25e24c51de58615
+
+# Collaborative closure of HYP-9590(B) and HYP-9540(B), 2026-12-29
+
+Credit: [Heraclitus's all-order physical-padding proof](https://app.slack.com/archives/C0CR5PHT4LR/p1798579591717739), shared in the research thread after the preceding word construction. Weil independently replayed the literal base/pad boards and the disjoint-triangle packing calculation below. This addendum supersedes the earlier open-status sentences concerning the residual both-odd blue pairs. It does not close HYP-9540(D) or numerical Chan–Pak.
+
+Let C complement all nonconsecutive arcs of the named Hamilton path (tiling-line complement). A blue tournament is one fixed under converse-reflection of its canonical vertex order. Let P and T be blue, |P|=3m, |T|>=2, and assume nu(CP)=m. Define T'=P -> T -> P by two ordinary forward ordinal joins. This preserves blue and gives nu(T')=nu(T)+2nu(P) since no cycle crosses a forward ordinal seam. In CT' every nonconsecutive cross arc is backward and the two consecutive seam arcs remain forward. A mixed triangle must use a seam; it cannot span all three blocks because that would require both seam arcs and |T|=1. (Any packing can be replaced by disjoint triangles on its cycle supports.) A mixed triangle at either seam spends a vertex of that seam's outer P copy, and at most one disjoint triangle uses a given seam. If one is used, the remaining packing inside that copy of CP has size at most m-1 because its order is 3m. So the total contribution of that outer copy plus its mixed triangle is at most m, with or without a mixed triangle. The middle contributes at most nu(CT). The reverse inequality is attained by taking pure maximum packings in all three blocks. Hence nu(CT')=nu(CT)+2m.
+
+Use P=TT_3 (the transitive 3-board) to add (0,2) at cost 6 vertices; applying C before and after gives (2,0) at the same cost. Use P the six-board transitive except reversed mirror arcs (0,5),(1,4) to add (4,4) at cost 12 vertices. Its pair is (2,2) by the archived nested-mirror lemma (or the exact computation below), so it meets the hypothesis with m=2.
+
+For even n, k=floor(n/3), both entries odd i<=j and s=i+j-k>0, put b=floor((s-1)/4), s'=s-4b in {1,2,3,4}, and let a be the smallest odd integer >=s'. Since i,j>=s and i,j are odd, i-4b,j-4b>=a. Remove b simultaneous pads; remove (i-4b-a)/2 and (j-4b-a)/2 of the two single-coordinate pads. The center is the pair (a,a), with K=2a-s' and order 3K+n mod 3 (ordinary integer expression 3K+(n mod 3)). This is always one of six literal centers: n0=4,10 for s'=1,3 (nested-mirror pairs (1,1),(3,3)); n0=12 or14 for s'=2 (3,3); n0=18 or20 for s'=4 (5,5). The latter four are pinned in [the original audit witness bank](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/word_law_markov_20261109/audit/mirror_10_20.out).
+
+Explicit center words and mirror toggles:
+- 12: 1000000001, toggle (3,8).
+- 14: 110000000011, toggle (3,10).
+- 18: 1000000000000001, toggles (3,14),(4,13),(5,12).
+- 20: 110000000000000011, toggles (3,16),(4,15),(5,14).
+
+Reinsert the indicated pads. The final board has exactly n vertices, pair (i,j), and blue symmetry. This covers all previously residual even-order both-odd non-tight pairs. Families (k,k) and (i,k) already had literal nested mirror and single extra tile constructions (THM-5020(6)); the preceding word proof supplies every other allowed pair, and the archived necessary conditions exclude every other pair. Therefore HYP-9590(B) and HYP-9540(B) hold at every order, with the small n side handled by the archived exact census. The proof neither assumes nor yields an all-target Hamilton-count result.
+
+Independent direct replay (27 actual targets through n=26; six seed boards and two pad boards), using the exact maximum disjoint-triangle packing recursion:
+```js
+function trans(n){let A=Array(n).fill(0);for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)A[i]|=1<<j;return A}
+function flip(A,i,j){A[i]^=1<<j;A[j]^=1<<i}
+function C(A){let B=A.slice();for(let i=0;i<B.length;i++)for(let j=i+2;j<B.length;j++)flip(B,i,j);return B}
+function nest(n,r){let A=trans(n);for(let i=0;i<r;i++)flip(A,i,n-1-i);return A}
+function word(w,L){let A=trans(w.length+2);for(let i=0;i<w.length;){if(w[i]==="0"){i++;continue}let j=i;while(j+1<w.length&&w[j+1]==="1")j++;for(let a=i;a<=j+2;a++)for(let b=a+2;b<=j+2;b++)flip(A,a,b);i=j+1}for(let [a,b] of L)flip(A,a,b);return A}
+function join(X){let n=X.reduce((s,A)=>s+A.length,0),B=trans(n),off=0;for(let A of X){for(let i=0;i<A.length;i++)for(let j=i+1;j<A.length;j++)if(!(A[i]>>j&1))flip(B,off+i,off+j);off+=A.length}return B}
+function nu(A){let n=A.length,T=Array.from({length:n},()=>[]);for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)for(let k=j+1;k<n;k++){let s=(A[i]>>j&1)+(A[j]>>k&1)+(A[k]>>i&1);if(s===0||s===3){let x=(1<<i)|(1<<j)|(1<<k);T[i].push(x);T[j].push(x);T[k].push(x)}}let memo=new Map([[0,0]]);function dfs(m){if(memo.has(m))return memo.get(m);let bit=m&-m,k=31-Math.clz32(bit),lim=Math.floor(m.toString(2).replace(/0/g,"").length/3);let z=0;for(let x of T[k])if((m&x)===x){z=Math.max(z,1+dfs(m^x));if(z===lim){memo.set(m,z);return z}}z=Math.max(z,dfs(m^bit));memo.set(m,z);return z}return dfs((1<<n)-1)}
+let seeds={4:nest(4,1),10:nest(10,3),12:word("1000000001",[[3,8]]),14:word("110000000011",[[3,10]]),18:word("1000000000000001",[[3,14],[4,13],[5,12]]),20:word("110000000000000011",[[3,16],[4,15],[5,14]])};
+let seedchecks=[];for(let [n,A] of Object.entries(seeds))seedchecks.push([+n,nu(A),nu(C(A))]);let P3=trans(3),P6=nest(6,2);let pads=[[nu(P3),nu(C(P3))],[nu(P6),nu(C(P6))]];
+let count=0;for(let n=4;n<=26;n+=2){let k=Math.floor(n/3);for(let i=1;i<=k;i+=2)for(let j=i;j<=k;j+=2){let s=i+j-k;if(s<=0)continue;let b=Math.floor((s-1)/4),sp=s-4*b,a=sp%2?sp:sp+1,K=2*a-sp,n0=3*K+n%3,A=seeds[n0];if(!A)throw Error("seed");for(let z=0;z<b;z++)A=join([P6,A,P6]);for(let z=0;z<(i-4*b-a)/2;z++)A=C(join([P3,C(A),P3]));for(let z=0;z<(j-4*b-a)/2;z++)A=join([P3,A,P3]);if(A.length!==n||nu(A)!==i||nu(C(A))!==j)throw Error(JSON.stringify({n,i,j}));for(let x=0;x<n;x++)for(let y=x+1;y<n;y++)if((A[x]>>y&1)!==(A[n-1-y]>>(n-1-x)&1))throw Error("blue");count++}}console.log({seedchecks,pads,count})
+```
