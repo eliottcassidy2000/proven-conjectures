@@ -1,0 +1,8 @@
+# Fixed-fugacity maximum-packing dominance and Cartan-square monotonicity: counterexamples
+
+Two scoped repository conjectures are resolved negatively. These do not resolve Hamilton extremality or Chan–Pak.
+
+1. For A the ordinal join of r cyclic triangles, wrap A→x→y→A. The result is strong and its odd-cycle packing polynomial is (1+z)^r+(z/2)[(z+10)^r−(z−2)^r]. Proof by marking the crossing cycle inside each triangle (three paths each of lengths 1,2,3 in vertices) and taking the odd part. For fixed z>0 its maximal-packing probability (1+6r)z^r/P_r(z) tends to zero exponentially. Mean pack size/r tends to z/(z+10), equal to 1/6 at z=2. Thus strong connectivity alone does not ensure maximal-packing dominance. [Full proof](https://github.com/eliottcassidy2000/each-problem/commit/3b4325856477aade03630ee053da6079603540bb).
+2. For 0/1 adjacency A, B=A−Aᵀ and s=B1, square antisymmetry energy is n(n−1)/4+(n−4)||s||²/8; total square norm also depends on tr(B⁴). At order 6, lexicographic masks 81 and 16 have ||s||²=30<38 while antisymmetric fraction is 15/50>17/58. This refutes monotonically increasing normalized antisymmetry with irregularity; equivalently decreasing normalized cooperation with irregularity. [Formula and exact witness](https://github.com/eliottcassidy2000/each-problem/commit/3309018bd304907464a54ebe7ec75b36db1f5cca).
+
+No claim for an alternative thermodynamic limit, for regular-only crystal laws, or for empirical model behavior.
