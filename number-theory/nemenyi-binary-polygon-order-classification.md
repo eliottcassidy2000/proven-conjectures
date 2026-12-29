@@ -1,0 +1,2 @@
+# Binary polygon lanes classified
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5cd55daa11a780d8aadaa657a98b48d9d5e0dafc). Using Gauss–Wantzel, 2^m−1 is constructible for m>=2 iff m=2,4,8,16,32; a non-dyadic exponent introduces a prime of odd multiplicative order. For 2^m+1 constructibility is equivalent to m=2^s and F_s prime. This completes the minus-family cutoff, not the exact-five-Fermat conjecture.
