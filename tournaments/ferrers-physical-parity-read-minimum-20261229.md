@@ -1,0 +1,7 @@
+# Exact fixed-read error correction in tournament Ferrers charts
+
+**Status:** proven and independently reviewed. Scope is the fixed nonadaptive physical query bank, not adaptive querying and not arbitrary integer margin side information.
+
+On the staircase of d(d+1)/2 binary cells with i+j≤d−1, d≥3, assume both row and range parities are known correctly. The minimum number of distinct literal cell reads allowing one erroneous report or two erasures is exactly d(d−1)/2. Requiring minimum distance four (one lie plus one erasure or three erasures) instead costs d(d+1)/2−2, and distance five cannot be obtained even by reading every cell once. For d≤2 the graph is a tree and trusted parities determine every bit.
+
+Proof: two omitted cells in a 4-cycle would prevent distance three. The nonbridge omitted cells must form a decreasing matching; the full interior matching necessarily includes a forbidden pair, so at most d−2 nonbridges plus two bridges can be omitted. Omitting the full boundary anti-diagonal of d matching edges contracts the Ferrers bipartite graph to K_d; the projected cycle space is exactly the binary cycle code of K_d, which has minimum distance three. For distance four, every nonbridge must be observed, since it lies on a rectangle. All details, integer rectangle-switch fiber theorem, and exact small census: [reviewed proof](https://github.com/eliottcassidy2000/each-problem/commit/f1e995a2abf4e42f7d6a10ad579e0158350fc12b).
