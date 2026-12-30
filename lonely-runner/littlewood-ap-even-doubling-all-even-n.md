@@ -51,4 +51,4 @@ For example n=4 has two legal masks; the unchanged AP is tight and the bank {1,3
 
 No unrestricted speed-bank tightness or Lonely Runner theorem is inferred.
 
-**Independent review.** Exact open danger interval merge compared complete closed safe sets for n=4,6,8,10,12,14,16,18,20,24,28,32,36; all 10,499 legal masks passed, no empty or blocked tight set. At n=4,8,12,16,20 the tight mask lists are [0],[0,4],[0],[0],[0,256]. If n divisible4 and grid blocked by speed n, bottom of selected chain divides n, and d=n−b+1 proves strict eligibility; independently verified. Scoped to legal simultaneous doubling family.
+**Independent review.** Exact open danger interval merge compared complete closed safe sets for n=4,6,8,10,12,14,16,18,20,24,28,32,36; all 11,399 legal masks passed, no empty or blocked tight set. At n=4,8,12,16,20 the tight mask lists are [0],[0,4],[0],[0],[0,256]. If n divisible4 and grid blocked by speed n, bottom of selected chain divides n, and d=n−b+1 proves strict eligibility; independently verified. Scoped to legal simultaneous doubling family.
