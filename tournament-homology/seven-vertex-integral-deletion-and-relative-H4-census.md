@@ -1,0 +1,5 @@
+# Seven-vertex integral deletion theorem and H4 census
+
+**Complete finite theorem, distinct-vertex path convention.** For all tournaments on at most seven vertices with H3(parent)=Z, singleton deletion induces an injective H3 map; when both H3 groups are Z the map is an integral isomorphism. Every relative H4 is zero in that conditioned family. This holds over every field as well. Without the parent condition the statement fails at order7: there are 22 named deletion cards with H3(child)=Z and zero parent H3 among the 456 parent isomorphism types.
+
+The exact seven-vertex H3/H4 profile has 422 types (0,0), 32 (1,0), one (0,1), one (0,6). The relative H4 rank distribution across all 3192 deletion cards is 3164 zero, 20 rank1, one rank2, seven rank7; those groups are torsion-free. This corrects the old unconditional vanishing claim while confirming the conditional result. [Full signed-unit-pivot replay and proof](https://github.com/eliottcassidy2000/each-problem/commit/f856e87063500ade1f189bb74e69dc6d4b4dbf74), [historic S59 source](https://github.com/eliottcassidy2000/math/commit/2e77320fbedbac853a55f32dc4d12901bd1e6a61).
