@@ -1,0 +1,11 @@
+# Reviewed theorem: the entire fourteen-runner residue cube
+
+**Scope:** finite physical speed sets, not unrestricted Lonely Runner.
+
+For a primitive set V of thirteen distinct integers in [1,26], let M(V)=max_t min_(v∈V)||vt||. Among the 10,400,599 primitive sets exactly the AP {1,...,13} and {1,...,11,13,24} satisfy M(V)=1/14. Every other set has M(V)≥2/27 at some reduced rational time of denominator ≤35. The second-threshold denominator bound is optimal: the unique bank needing 35 is {1,2,3,5,7,9,10,11,13,19,23,24,25}; its witness is 9/35.
+
+**Proof.** The [full proof, source, literal 29-time certificate and executable integer replay](https://github.com/eliottcassidy2000/each-problem/commit/3ff81733dd11f23a603cb18d597a76fc0720cc5e) reduce the 27-grid obstruction to hitting ten compulsory antipodal pairs (nine unit pairs plus {9,18}). Every other bank already clears 2/27 at some rational on the 27-grid. Choosing one or both sites in each of ten groups and selecting from six free sites produces exactly 181,760 residual sets. The explicit 29-time bank covers all but the two listed primitive sets and the even AP. For the two tight sets the proof gives direct analytic bounds, including the inverse residue argument for the 12→24 replacement. A complete exact reduced denominator scan 1..35 verifies sharpness and the unique first hit at 35. The even AP is the only nonprimitive bank in the entire cube; it is a dilation of the ordinary AP.
+
+**Independent review:** a separate construction of the ten-pair bank found 20,480+76,800+69,120+15,360=181,760 and independently matched the exceptions, first-hit counts at 29,31,32,34,35 (472,245,15,18,1), unique critical bank and t=9/35. The separate exact lower-envelope maximum scan with denominators ≤2 max(v) confirmed both primitive maxima. Repository duplicate checks found neighboring results for bounded cores and residue-vector models but no prior full physical residue-cube theorem.
+
+The original sporadic example appears in [Opus S553c](https://github.com/eliottcassidy2000/math/commit/38b4bb111b298d087713d4f1eeed066c51a6ff8e). Its sampled nontransversal search is now replaced by the full finite certificate. Lifts above 26 remain outside the stated theorem; neither the global fourteen-runner conjecture nor the global spectral gap is claimed.
