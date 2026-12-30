@@ -45,3 +45,6 @@ This is not a Keller product potential with a globally invertible differential m
 
 
 Original independently checked result: [each-problem] (https://github.com/eliottcassidy2000/each-problem/commit/b7d94228a878988e34090a2f00c9d3199f0aaf2d). This is a completed negative result for the precise auxiliary conjecture, not a solution to JC(2).
+
+
+**Attribution correction (next chronological session S25, Dec30):** [THM-5147](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/01-canon/theorems/THM-5147-euler-fields-in-twisted-de-rham-classes-and-the-failure-of-the-mathieu-property-for-broughtons-polynomial.md) already settled HYP-9668(E') on November 11, for the more general single-root family. The proof above is an independent re-derivation and check, not a new resolution. The subsequent [multipuncture extension](https://github.com/eliottcassidy2000/each-problem/commit/7aa0791a53f2c806687a13a62ba54bf7d27aef14) proves codimension equal to the number of distinct roots of Q and non-Mathieu for every P+Qy with a repeated root of Q.
