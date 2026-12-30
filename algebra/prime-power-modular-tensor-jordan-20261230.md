@@ -1,0 +1,7 @@
+# Modular tensor of a prime-power Jordan chain and an arbitrary chain
+
+For a field F of characteristic p, q=p^k, and b=qt+r, 0<=r<q, the nilpotent matrix J_q⊗I_b+I_q⊗J_b has q−r Jordan blocks of length qt and r of length q(t+1), discarding zero lengths. This is an exact all-b finite-characteristic theorem.
+
+Proof: write the tensor space F[x,y]/(x^q,y^b), with the operator multiplication by u=x+y. Because (u−x)^q=u^q−x^q in characteristic p, the relation y^b becomes u^(qt)(u−x)^r modulo x^q. Thus the module over F[u] is the cokernel of multiplication by u^(qt)(u−x)^r on the free rank-q module F[u,x]/x^q. For r=0 this is simply q copies of F[u]/u^(qt). For 0<r<q the cokernel of the unscaled (u−x)^r is F[u,y]/(u^q−y^q,y^r)=F[u,y]/(u^q,y^r), hence r copies of F[u]/u^q. The unscaled matrix has q−r unit Smith factors and r factors u^q. Multiplication by scalar u^(qt) adds qt to each Smith exponent. Therefore the claimed Jordan decomposition is exact.
+
+Scope: This is a finite-characteristic tensor-monodromy result and does not contradict the usual characteristic-zero Weil–Deligne Clebsch–Gordan formula. Its motivation is the actual GLn source's monodromy formula in Challenge 32 and Functoriality/SmallRank/GaloisRepresentations/WeilDeligne/Statement.lean at pinned commit 9924a353b78b2920c20fdf585ae0e302d6206451. Proof and 408 direct modular rank checks: https://github.com/eliottcassidy2000/each-problem/commit/3b7dbe933c82f12ab7223165db4d1e5628990626 . No automorphy or global compatibility claim.
