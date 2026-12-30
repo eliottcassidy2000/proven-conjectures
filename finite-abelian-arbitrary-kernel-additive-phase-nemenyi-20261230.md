@@ -1,0 +1,3 @@
+# Complete scoped theorem: exact additive phase for every finite abelian hidden kernel
+
+[Full proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/aca43d547ef74980f7eef2e81d4afb8606bcd888). At p let D_j=dim(K[p] intersection p^jG). The minimum additive alphabet injective on K has order p^(sum D_j) and unique type with D_(j-1)-D_j factors of order p^j. If the type exponents are h_i and ambient exponents e_t, the number of optimal phase partitions is p^(sum_i(sum_t min(e_t,h_i)-sum_k min(h_k,h_i))). Multiply across primes. This follows from an adapted basis of the restricted dual character filtration. Verified all 3,476 named subgroups in ten finite groups, 8,139,498 disjointness tests. Complete finite theorem, not a global GLn/RH result.
