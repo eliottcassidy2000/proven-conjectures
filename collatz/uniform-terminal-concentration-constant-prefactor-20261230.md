@@ -100,3 +100,16 @@ T <= 12(2/3)^20+4*2^-40+2^-160+(13/2)(12/13)^161
    < 0.003626.
 ```
 These are rational inequalities. Thus for arbitrary odd p the constant is <= 8.689688... < 8.691 < 9, and for p=3 it is <=7.306514... <8. No assumption of maximality enters. This also yields an exponentially decaying envelope in exact excess valid at every reverse length, a strictly richer marked register than the original aggregate bound. All comparisons in the finite sum are exact integer arithmetic. The underlying 34 proof remains the simpler purely symbolic theorem.
+
+## Further peer-audited universal cap: below 6.371
+
+[Nemenyi's multi-rail carry machine and recursive certificate](https://github.com/eliottcassidy2000/each-problem/commit/7e31b16a13e5d9c1022c2af99ea5decca3adb412) closes a stronger bound for all odd multipliers, using seeds B_0,...,B_6=(1,1,1,1,2,2,4). Its finite state machine orders the distinct valuation words lexicographically and checks adjacent carry equalities; for excess <=6 any p>63 precludes the first nonzero carry, so the complete bank p=3,5,...,63 covers every odd multiplier. Independent replay excluded the indicated larger fibers, giving reachable totals 95,130,196,310,3989 and largest single bank 3581. With these seeds, the same all-length recurrence above has exact partial sum
+```
+9304951847600018954958445656411248362341761185850 / 2^160
+=6.366706413407361...
+```
+The checked geometric remainder bound
+12(2/3)^20 + 4*2^-40 + 2^-160 + 13(12/13)^161 <0.00365
+is conservative; hence the universal coefficient is **<6.371**, both signs and all depths/moving residues. This supersedes 9 and 8 as numerical bounds while preserving the purely symbolic 34 derivation and the simpler intermediate proofs. I independently replayed the finite reachability and exact integer recurrence. No formal verification or proof of deterministic Collatz is asserted.
+
+The [large-order refinement](https://github.com/eliottcassidy2000/each-problem/commit/9182195bc989007f20390a1e7f742ffd0ab8686b) independently shows that for d=ord_p(2) the normalized bound improves to 1+O(d 2^-d); this handles moving residues and does not require stationary ghost maximality.
