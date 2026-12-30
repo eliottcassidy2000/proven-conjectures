@@ -1,0 +1,32 @@
+# Pointwise Laver bound for the jointly-quadratic rank-two cubic branch (when the inverse exists)
+
+This uses the reviewed algebraic pencil theorem in [the dimension reduction proof](https://github.com/eliottcassidy2000/proven-conjectures/commit/0bcca1b6ab4e866ce7837a89643ff1954b3ff7f0) and the [finite-table doubling envelope](https://github.com/eliottcassidy2000/each-problem/commit/c43b9f77c7d82797f82609e56915a4db050fc28c). It gives a deliberately extravagant explicit uniform bound for the scalar part of the rank-two gate, sufficient for the exact q comparison. It does not address general rank-one or general low-arity cubics, and does not assert Laver inverse totality.
+
+## Uniform height circuit for scalar pencils
+
+Let p(x,y) be a genuine integer cubic of coefficient mass S>=1, jointly quadratic in y, with quadratic coefficient block A(x)=a(x)Q, Q constant symmetric, rank Q>=2. All other coefficients in p are arbitrary of the permitted degrees. We may multiply p by 2 for integral symmetric entries: the coefficient matrices of A are then integer and span a line. Their common direction has a primitive integral matrix Q and the scalar coefficients of a are integral (rational multiples of a primitive integer vector that are integral have integer multipliers). Both Q and a have entries of absolute value <=2S.
+
+Retain a principal submatrix of Q of order at most 3 and rank >=2: symmetric elimination uses single diagonal pivots or a pair from a zero-diagonal off-diagonal block. If a is constant and the only cubic term is in b(x)·y, retain also a named y coordinate carrying a nonzero quadratic coefficient of b. Thus at most four y variables are retained; the restriction is still genuinely cubic and its common form has rank >=2. Discarded variables are set to zero, not changed to new rational coordinates.
+
+There is now a one-parameter specialization with small coefficients:
+
+* Constant a: choose x=t v with v in {0,1,2,3}^k preserving a nonzero leading coefficient of b or the leading cubic of c. The degree-three grid theorem guarantees this. Every coefficient after the specialization has absolute value <=54S before rational diagonalization.
+* Nonconstant a: choose a_j!=0 and set all other parameter coordinates to zero, then x_j=(t-a_0)/a_j. Retained p remains genuinely cubic because aQ contains degree three. Coefficients of this one-parameter pencil have rational height at most (100(S+1))^8: clear the denominator a_j^3, numerator and denominator bounded using degree <=3 and |a_j|,|a_0|<=2S.
+
+Work now with at most four y coordinates and one parameter, with initial rational height B=(100(S+1))^8. Split radical and nondegenerate part of Q by rational congruence. A nonzero radical linear coefficient is solved by choosing t from {0,1,2} where that coefficient does not vanish, then solving the corresponding linear equation; no rank computation on a curve is needed.
+
+Otherwise apply the already proved norm repair. If a=t, b(0)!=0 is linear at t=0, b(0)=c(0)=0 is trivial, and b(0)=0,c(0)!=0 gives the binary cubic norm-secant under u=1/t. For constant a, a surviving b₂ gives quartic leading norm value Q(A) and the coefficient-matching construction; if Q(A)=0 with A nonzero, find rational W with B_Q(A,W)!=0 and the explicit isotropic pair A,W−Q(W)A/(2B_Q(A,W)), which solves any target. Otherwise choose a nonzero Q-norm perpendicular component by rational diagonalization and use matching of the three highest coefficients. If b is affine and c cubic, use the same binary norm secant. The secant formula works even for split binary form: it is a polynomial identity modulo u²+D with D!=0, so no rational-point oracle for an auxiliary curve is required. Tests for nonzero rational quantities select among the two possible affine directions and the three j choices.
+
+Every arithmetic operation after the one-parameter specialization is on an array of fixed size: at most four quadratic coordinates, five rational input coefficient polynomials of degree at most three (or at most 15 scalar entries for a symmetric quadratic matrix). For example one may implement congruence diagonalization by at most four single/pair pivots, updating at most sixteen matrix entries and sixteen basis entries, with at most sixteen rational operations per entry per pivot (<2048 operations). The transformed b coefficients (three vectors of size ≤4), radical test, a rational perpendicular direction, and the coefficient-matching/three secant formulas involve fewer than another 4096 rational operations (a fixed-size linear system may be solved by Cramer's rule, at most 24 products per determinant). Undoing the at-most-four-dimensional coordinate change uses fewer than 100 operations. Lifting each original parameter coordinate t v_i or (t−a_0)/a_j uses at most three operations per output coordinate with no accumulation in arity. Thus 8192 successive arithmetic operations is a deliberately loose circuit-depth bound; the finite input grid does not feed intermediate heights into the witness.
+
+If all inputs have rational height ≤B, a single +,−,×,÷ with nonzero divisor increases it at most to 2B². Induction gives final height at most (2B)^(2^8192). In particular
+
+    height <= (1000(S+1))^A, A=2^16384.
+
+This is far larger than an optimized exponent, but absolute, explicit, and independent of arity. In the nonscalar lane use the [reviewed sharper 162,000,000 S^4 tariff](https://github.com/eliottcassidy2000/each-problem/commit/b8dd9eb8b609a83d39f8eaa132f6dc88b9364616); it certainly fits this coarse universal bound.
+
+## Literal comparison
+
+Use q(S+5)-1 >= 2^S(q(5)-1), proved from the rescaled-orbit strict-increase identity in the cited finite-level translation note and independently from Dougherty's classical critical-point maps, conditional on the threshold being defined.
+
+For C=1000^A, the polynomial comparison reduces to C(2A+3)^A<q(5)-1. Its base-two logarithm is less than A(10+16386)<2^16400. Already Dougherty's 1993 lower bound is greater than F_4(3)=2^(2^65536)−3 in his hierarchy (F_3(t)=2^(t+3)−3); q(5)-1 therefore exceeds 2^(2^65536)−4 when defined, far above C(2A+3)^A. Hence the exact strict bound H<q(S+5) holds for every genuine cubic of this rank-two jointly-quadratic class, at every S where the exponent-indexed Laver inverse exists. No eventual-dominance threshold is required. This is a scoped theorem, not the unrestricted cubic conjecture. The algebraic witness circuit is PR independently of the existence of q.
