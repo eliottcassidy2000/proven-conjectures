@@ -1,0 +1,3 @@
+# Complete scoped theorem: growing-residue no prediction for Collatz synchronous-invariant labels
+
+[Full proof](https://github.com/eliottcassidy2000/each-problem/commit/1c6602c45b63f52e45673f95c76aef477cbd3bbb). For uniform n<=X and any deterministic label preserved under synchronous joining, the total variation distance from independence between label and residue modulo q is o(1), uniformly for q<=exp(o(sqrt(log X))). The label law is the actual empirical law, not an assumed limit. The same coupling gives near-homogeneity of almost all sliding windows at that scale. The return drift is transformed through logarithm and squared logarithm, making the offset debt logarithmic; actual integer exceptions remain possible. No universal Collatz proof or basin density follows.
