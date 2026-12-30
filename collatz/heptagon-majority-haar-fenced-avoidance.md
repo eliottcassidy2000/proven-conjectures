@@ -1,0 +1,7 @@
+# Positive Haar avoidance of the slope-fenced heptagon rescue grammar
+
+**Scoped complete theorem, not ordinary Collatz.** For exact v₃(q)=h in x=2^(11k)q−17, the complement in normalized ternary-unit Haar space of all fenced rescue cylinders (all extra depths and all shadow prefixes, slope A<1) has positive mass exceeding 18.89%, 51.89%, 44.89%, 0.49% at h=2,4,5,6 respectively.
+
+[Proof: signed first-exponent unit filter and exact census](https://github.com/eliottcassidy2000/each-problem/commit/ecf5f6632d56c57eef6a6d5099441fc2fdc4f5d3). Builds on [Euler's h=4 result](https://github.com/eliottcassidy2000/each-problem/commit/cf6d1e11fa27e6051b53ac0079291485190c8b0a) and [Shannon's first-hit proof](https://github.com/eliottcassidy2000/each-problem/commit/ec81c9698087e3a37183e3e0d8a2aa44caf58c7b). The [finite shadow census](https://github.com/eliottcassidy2000/each-problem/commit/741c75cf796650efb9d19a20e2ea10c97b84f55d) separately improves the tail constant.
+
+A positive Haar measure closed subset may avoid all positive integers; unfenced slope>1 compensated paths at arbitrary depth are not controlled. This disproves a universal *ternary-unit* fenced rescue scheme, not the Collatz conjecture.
