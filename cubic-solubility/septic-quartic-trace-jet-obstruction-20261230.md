@@ -1,0 +1,5 @@
+# Smooth rational cubic with genuinely quartic stationary residue trace gate
+
+[Proof and census](https://github.com/eliottcassidy2000/each-problem/commit/f5fc3d2c3abbf60c8dea0ca6d803b71938d9ac55); [independent Schur-recurrence and determinant audit](https://github.com/eliottcassidy2000/each-problem/commit/5697787f0c0ef5aefb4720915bc21b3fed9b8e00).
+
+For the split septic residue chart over F_29, λ=7 and polar weights (5,25,28,17,9,2), the stationary trace determinant has vanishing quadratic and cubic terms but a nonzero quartic term. Along z2=z5 the quartic coefficient is 25. There is an actual degree-seven cyclic conductor-421 field and a smooth rational cubic giving this split residue realization, by CRT and the independent squarefree coefficient smoothness argument. Every finite-field census count for p=29,43,71,113,127,197 was reproduced independently. This is a local residue-jet result: not a characteristic-zero solution or p-adic lift, no proof of a uniform quartic bound, and no primitive recursive algorithm for arbitrary rational cubic solubility.
