@@ -1,0 +1,9 @@
+# Two scoped results: Mycielski c=4 obstruction and conditional PR smooth-cubic decision
+
+Full proofs: https://github.com/eliottcassidy2000/each-problem/commit/9025e3388d7fca83e4a4ba59d18339b09d366898
+
+1. Unconditional: a graph of chromatic number at least c contains, after c(c-1) ordinary Mycielski iterations, two anticomplete induced copies of a c-chromatic induced subgraph. The 12-round c=4 case rules out iterated ordinary Mycielski towers as unbounded counterexamples to the remaining Erdős #1111 c=4 question. It is not a solution of c=4. Original conjecture already disproved by Liu–Meng; McKenna's linked theorem gives c>=5.
+2. Unconditional local theorem: smooth homogeneous degree d forms in n>d variables admit exact bounded p-adic local testing by a full-row-rank degree n(d−2)+1 Macaulay minor. For p dividing that minor, use exponent 2v_p(Delta)+1; other primes have a nonzero zero by Chevalley–Warning and smooth lifting. In odd degree real solubility is automatic.
+3. Explicitly conditional: accepting Theorem II of https://github.com/elliotglazer/astra-6-3-math/blob/cubic-surfaces-v1.0.0/cubic-surfaces/manuscript/cubic-surfaces.tex, the preceding local algorithm is a primitive-recursive YES/NO algorithm for rational solubility of smooth projective cubics of dimension >=3. This neither independently establishes that source theorem nor yields a primitive-recursive rational witness-height bound. Smooth plane cubics, smooth cubic surfaces, arbitrary affine or singular cubics, and IΣ₁ formalization are not established by this conditional result.
+
+Separate finite-group obstruction: https://github.com/eliottcassidy2000/each-problem/commit/a16803b6d3dfb50e31c8df65b5f1001d517a16c2 gives the exact marked defect for partial-height relative partition jumps; no claim of a cubic global existence result.
