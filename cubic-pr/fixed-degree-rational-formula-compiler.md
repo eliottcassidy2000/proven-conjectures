@@ -1,0 +1,3 @@
+# Fixed coprime degree point compiler for smooth cubic surfaces
+Proof: https://github.com/eliottcassidy2000/each-problem/commit/eb78f6735054892240e6db7ddc9c0a7f2b542671
+Conditional on the cited Alexeev–Schreieder theorem (external theorem, not independently reproved), for every fixed coprime degree format there is a finite rational formula bank, hence a nonexplicit primitive recursive algorithm given the degree witness. The generic anisotropy obstruction rules out a finite input-only rational formula bank on all soluble forms. No uniform PR algorithm in unbounded degree or without witness is proved.
