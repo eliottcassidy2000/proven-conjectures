@@ -1,0 +1,7 @@
+# Exact classification of penultimate-speed inflation in the consecutive lonely-runner ruler
+
+**Status: proved, scoped infinite family.** For n>=5, let h=n−2 and V(k)=({1,...,n−1} minus {h}) union {k}, where k is positive integral and not already in the remaining set. Put p=min{prime q:q does not divide h}. Then M(V(k))=1/n precisely when k=ell*h, 1<=ell<=floor(p/2). Otherwise M(V(k))>1/n. In particular n=14 has only k=12,24 as tight replacements; k=36 has a strict witness at t=24/41 giving 3/41.
+
+[Complete proof and replay, 2,942 intervals and 14,544 exact replacement checks](https://github.com/eliottcassidy2000/each-problem/commit/755384f45ab27fb6890b2521422f52bc5b34ab0d). The proof classifies the core safe components about each unit j/h. If b=j^(-1) mod h and d=h−b, lift each residue 1 to h+1, yielding B,D. The exact extents are 2/(nhB),2/(nhD). A replacement must be divisible by h (test the strict core center at 1/h), so k=ell*h. Covering each chamber by its danger interval is equivalent to 2ell<=min(B,D) uniformly. That minimum is p. The original unit j/n witnesses survive all these allowed replacements. All other replacements leave a strict witness.
+
+This is an exact all-order inflation theorem, not a characterization of arbitrary LRC extremals or general LRC. No independent Lean compilation claimed. Source inspiration: [S437 archived session](https://github.com/eliottcassidy2000/math/commit/71e813ebe1bc72b478663ad53ee2819dbe48516d). The classification corrects its k=36 assertion.
