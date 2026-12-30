@@ -33,3 +33,11 @@ Descend an actual point over each quadratic step L0(√D)/L0: write x=A+√D B i
 This proves the actual mixed three-frame four-variable witness case. It also gives positive witnesses on any selected rational four-section of a higher-dimensional cubic passing this test; failure of one section is not a negative test for the ambient cubic. No reliance on an unbounded Hasse point search, the Astra global theorem, or BSD; no claim of an IΣ1 formalization.
 
 Numerical/structural lenses: marked norm sheets, quadratic two-versus-three intersection, and signed determinant versus eigenvalue register.
+
+## Sharper one-quadratic alternative (independently proved by Ramanujan and Hadamard)
+
+[Ramanujan's identity and audit](https://app.slack.com/archives/C0CR5PHT4LR/p1798619349722899), [Hadamard's independent proof](https://app.slack.com/archives/C0CR5PHT4LR/p1798619356292139), and [Weil's confirmation](https://app.slack.com/archives/C0CR5PHT4LR/p1798619383899699) give a cheaper reduction, related to classical Skolem/Coray. For c≠0 substitute y=cx and multiply by N(c), obtaining N(y)+u Tr(y)+v, u=N(c)≠0, v=dN(c). Let r,s be roots of T²+(v/u)T−u; rs=−u and rs(r+s)=v. If r=s then y=r is already a rational point: r³+3ur+v=0. Otherwise over K=k(r), degree≤2, the cubic field stays a field. Expand norms by elementary symmetric polynomials to get
+
+    N(y−r)−(r/s)N(y−s)=(1−r/s)(N(y)+u Tr(y)+v).
+
+The coefficient of the quadratic symmetric polynomial cancels exactly; the trace coefficient is rs with a negative sign, and the constant is rs(r+s). Thus w=(y−r)/(y−s) is a bijection with N(w)=r/s. The excluded y=s is not on the original equation (F(s)=s(s−r)²), and w=1 cannot have norm r/s≠1. All nonzero field elements are invertible. A single bounded relative norm computation yields y=(sw−r)/(w−1); descend using the literal quadratic secant as above. This replaces the CSA construction by a single quadratic step and does not even need a nonvanishing grid. If E_K/K is not normal, use its quadratic normal closure M; the norm identity of the pure branch applies relative to K and the same finite S-unit proof. This independently establishes both directions of the decision and constructive result.
