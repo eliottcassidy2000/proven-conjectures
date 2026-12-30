@@ -1,6 +1,6 @@
-# Gaussian quadratic moments: exact nullcone, sharp finite test, sharp insertion horizon, Catalan census
+# Gaussian quadratic moments: supplemental sharp insertion horizon and real-spectrum classification
 
-**Status: complete theorem for degree at most two over complex coefficients.** Independent proofs of the Catalan census were supplied by Euclid, Ramanujan and Hadamard. This is not a proof of the unrestricted Gaussian moment conjecture, nor of the Jacobian conjecture. No priority claim relative to existing literature.
+**Status: complete theorem for degree at most two over complex coefficients.** The existing [canonical theorem and plane-tree correspondence](https://github.com/eliottcassidy2000/proven-conjectures/blob/60c70afdcfbca3103f461651301844060d6647f2/proved/quadratic-gaussian-moment-horizon-catalan-spectra.md) credits Riemann, Cauchy, Gauss and the Gendron–Tahar isoresidual theorem. This supplemental receipt retains the sharper insertion cutoff floor(n/2) deg Q and additional classification, alongside independent corroboration; do not count the underlying Catalan theorem twice. Independent proofs of the Catalan census were supplied by Euclid, Ramanujan and Hadamard. This is not a proof of the unrestricted Gaussian moment conjecture, nor of the Jacobian conjecture. No priority claim relative to existing literature.
 
 ## Statements
 
@@ -20,3 +20,7 @@ Let X be an n-dimensional standard real Gaussian and P=XᵀAX+bᵀX+c with compl
 - Historical origin: [S62 retraction and correction](https://github.com/eliottcassidy2000/math/commit/8f2725e30d8864a96a8472372ba385036937083a). The conjecture in unrestricted degree remains open; the original top-factorial dominance route is false. None of these proofs relies on that estimate.
 
 The Catalan appearance is an exact proved enumeration, not a numerical analogy. A structural bijection to noncrossing partitions is a separate next problem.
+
+## Additional real-spectrum classification
+
+[Ramanujan's Gauss–Radau fixed-point proof](https://app.slack.com/archives/C0CR5PHT4LR/p1798601131986609) gives exactly one positive normalized spectrum. [Independent signed-endpoint argument](https://github.com/eliottcassidy2000/each-problem/commit/bf574aa1164c3733cfdb62fd38dbeeb834081ff6), also [proved independently by Ramanujan](https://app.slack.com/archives/C0CR5PHT4LR/p1798601144188919), excludes mixed-sign real eigenvalues by orthogonality against the interior-node polynomial: it would make a strictly negative integral vanish. Therefore exactly one projective spectrum has all eigenvalues real after scaling. This is different from a conjugation-invariant complex spectrum. For that positive representative every squared linear coefficient is negative. [Erdős's independent Catalan convergence](https://github.com/eliottcassidy2000/each-problem/commit/38fea243789eaf159905b62802971c9de33a4e71) flags the already canonical proof and recommends preserving the sharper insertion cutoff.
