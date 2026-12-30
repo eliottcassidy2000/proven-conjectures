@@ -1,0 +1,5 @@
+# Near-floor Hamilton path packing has a logarithmic exceptional kernel
+
+Suppose a tournament has at least k vertex-disjoint cyclic triangles and at most B 3^k Hamilton paths, B≥1. For exceptional strongly connected components of order s≥4, set E=sum floor((s−1)/3). Then E≤floor(log_{5/3} B), and their total order is at most 6E. This bounds exceptional SCC size logarithmically, regardless of total tournament order or k.
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/01499bc44700be099a29c0c297625c1485fecd81), [independent audit via the Busch primary theorem and direct permutation census](https://github.com/eliottcassidy2000/each-problem/commit/2346e4e8d70680d7d5710709b624aa7d4e0c0887). The exact strong minimum for component sizes 3j,3j+1,3j+2 is respectively 3·5^(j−1),5^j,9·5^(j−1). Compare this to 3^floor(s/3) and multiply across ordered SCCs. For B<25/9 the normalized H/3^k spectrum is restricted to 1,5/3,17/9,23/9, with the exact feasible padding conditions in the proof. This is a near-floor structural theorem, not unrestricted Chan–Pak.
