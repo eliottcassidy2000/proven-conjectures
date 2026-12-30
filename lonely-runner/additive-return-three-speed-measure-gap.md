@@ -41,3 +41,6 @@ Three archive lenses: [S552 adjacent-root formula](https://github.com/eliottcass
 ## Independent review
 Independent arithmetic review confirmed the coarea normalization, periodized Bernoulli signs and sharp equality cases. This is a scoped statement resolving the additive-return subfamily, not the unrestricted measure gap.
 Source: [research record](https://github.com/eliottcassidy2000/each-problem/commit/52bbb82770c8c027f33ac42c38fd9d27f762e605).
+
+## Archive priority clarification
+The later named session [S553a, THM-393](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L57898-L57906) already established exactly this formula and gap via moving windows. The present Bernoulli/coarea proof independently recovers that archived theorem; no novelty priority is claimed. The transfer of S553a extends it to arbitrary thresholds and exact maximizing phases.
