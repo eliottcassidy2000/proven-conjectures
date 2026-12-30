@@ -56,3 +56,6 @@ Consequently the liminf theorem is actually valid over **all** single upward AP 
 
 
 Independent Fermat audit also verified the full low-deletion θ margin, including d≤2n+3 in the .014n inequality and the D=3 exclusions. The liminf 2 therefore holds for all arbitrary single upward AP swaps, not just high multipliers. Primary Fan–Sun article attribution checked. No unrestricted spectrum conclusion.
+
+
+**Equality-scale characterization.** Along any sequence n→∞ of loose single swaps with n²log(n)Δ→2, low deletions and high nonmultiples are excluded by the uniform margins. High multiples with h≥3 have lower scaled gaps ≥3−o(1) by the same PNT bound c0≤2+(1+o(1))log n/h, so h=2 eventually. Then p=least missing prime tends to infinity; c0=(p+1)/2. For c≥c0+1 the strictly increasing maximum has gap at least the c0+1 gap (numerator3), and log n≥(1−o(1))p, so scale ≥6−o(1). Thus c=c0 eventually. At h=2,c=c0 the scale tends to2 precisely when log a/p→1, equivalently log(a/∏_{ℓ<p}ℓ)=o(p), with p∤a. This includes the bare primorial and all subexponential excess prime factors excluding p. Independent Fermat derived this characterization and also exact rational endpoint replay of the low margin through n100 (45,684 possible low replacement tuples, no failure; the proven width bound excludes all larger replacement heights).
