@@ -1,0 +1,3 @@
+# Complete scoped theorem: exact leaf marginal for real-projective Gaussian spectra
+
+[Proof and 100-row exact replay](https://github.com/eliottcassidy2000/each-problem/commit/5047ceb5da892ea103d5bc38c40890825f71b4c7). For n>=1, m=floor(n/2), a=floor((n-1)/2), the conjugation-fixed sharp quadratic spectrum leaf counts are binom(m,r)binom(a,r) at L=2r+1 and binom(m,r)binom(a,r-1) at L=2r. They are symmetric under L->n+1-L, with mean (n+1)/2 and variance n/4-1/(4(n-1)) for even n, n/4-1/(4n) for odd n. Odd L is the geometric terminal-real-leaf bit. The exact products follow from the leaf-marked Catalan series identities and Lagrange inversion. No higher-degree Gaussian theorem follows.
