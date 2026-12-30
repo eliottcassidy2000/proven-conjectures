@@ -1,0 +1,3 @@
+# Complete scoped theorem: sharp sparse-minus affine-joining time tail
+
+[Full proof](https://github.com/eliottcassidy2000/each-problem/commit/ee8af5662415779091513011c961ef87b672ea5e). The Haar adjacent sparse-minus affine joining time T satisfies P(T>N)=Theta(N^-1/2) and E[T^q] is finite exactly for 0<q<1/2. The upper bound uses the killed-walk height cut, summable 2-adic valuation cost, finite mean number of excursions and finite expected zero-gap waiting. No logarithmic loss and no hypothesis about actual positive integer orbits reaching 1.
