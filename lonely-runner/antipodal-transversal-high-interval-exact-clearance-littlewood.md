@@ -20,3 +20,5 @@ The prior S567 antipodal defect polynomial and S565 identical-carousel metric co
 
 
 **Independent review.** Exact enumeration of all cusp and pair-crossing candidate times (denominators 2v and v±w) for a≤35,k≤14 yielded 413 high intervals and 307,076 evaluations; all attained the claimed value and exactly two maximizing times. The proof and primitive residue lifts pass; this refutes universal tightness, not the conjectural floor inequality.
+
+The independent reviewer also reproduced the entire six archived small boxes n=4,6,8,10,12,14 by exact rational time arithmetic: primitive counts 79,461,1716,5005,12376,8568; zero-measure counts 1,2,3,1,1,1; transversal counts 1,2,1,1,1,1; zero below-floor cases. The two n=8 exceptions are tight but nontransversal, [1,2,3,4,5,7,12] and [1,4,5,6,7,11,13]. The finite observations are confirmed; the unrestricted two-way identification fails.
