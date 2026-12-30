@@ -1,0 +1,5 @@
+# Exact odd-cycle conflict fugacity crossover on seven vertices
+
+**Complete finite theorem and counterexample to the archived universal assertion.** For all seven-vertex tournaments, the maximum of the named odd-cycle collection polynomial at positive fugacity λ is 1+80λ+7λ² for λ≤3 and 1+59λ+14λ² for λ≥3. Equality cases are Paley7 alone for λ<3, the cyclic interval tournament alone for λ>3, and both at λ=3, up to isomorphism. In particular Paley does not maximize every λ≥2 as conjectured in the S51–S52 synthesis.
+
+[Full computation, all 456 orbit representatives, exact polynomial census and proof](https://github.com/eliottcassidy2000/each-problem/commit/b9ddf1c68ae6e7389d531c42017c57a1aaf69bf4). Every one of the 2^21 labeled tournaments is covered by a relabeling orbit; named simple cycles are counted exactly once and every disjoint triangle pair checked. The Pareto front has three points (80,7),(65,10),(59,14), of which the middle is never a maximizer at positive fugacity. This is an exact order-seven result and does not settle unrestricted Hamilton extremality at other orders.
