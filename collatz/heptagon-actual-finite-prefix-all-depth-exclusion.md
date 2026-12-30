@@ -1,0 +1,3 @@
+# Actual finite heptagon prefix all-depth smaller-rival exclusion
+
+[Exact proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/a0fe2a3c504339a720f7357a013828475abedbb7): for k=1, q=7,…,1300, precisely 628 starts x=2048q−17 have no smaller positive integer whose shortcut orbit reaches any of the twelve marked prefix endpoints. Explicit examples exist at every exact v₃(q)=0,…,6. Certification uses the entire forward orbits of all smaller odd seeds, through a finite increasing-source reachability table, not a maximum inverse budget. These starts also converge to 1. No claim of membership in the larger algebraic Haar-survivor set, infinitely many such roots, or Collatz convergence in general.
