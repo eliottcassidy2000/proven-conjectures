@@ -9,6 +9,8 @@ For positive w=W₀(k/2) and unique positive x satisfying wx=2 arctan(1/x),
 
     log H_k = 2k(log(k/w)−1) − k log(1+x²) + 2k/[w(1+x²)] + O(k^(3/4)).
 
+The improved O(log k) version, using Lagrange's exact coefficient entropy lemma, is proved in the final addendum.
+
 The following two proof stages retain the explicit finite integer envelope and then solve its continuum saddle. The second supersedes the first at every fixed inverse-log order.
 
 # All-zero staircase: the parabolic gap saddle fixes the next π² correction
@@ -120,3 +122,8 @@ Since x~π/w, the continuous maximizing u lies in the required window. Rounding 
 For example, expanding w x = π−2 arctan x gives x=π/(w+2)+O(w^−4). Substitution gives the earlier −π² k/log²k term. Keeping the Lambert-angle form avoids confusing coefficients that arise from expanding w with the genuine geometric central-gap correction.
 
 The archive lenses are the same structurally relevant but distinct inputs as in the π² proof: [power-saving triangle Lambert rail](https://github.com/eliottcassidy2000/math/commit/606ba1d609fffddbadbbbbd556d0bfe51877eec6) (different, linear endpoint singularity), [Ferrers geometric gap law](https://github.com/eliottcassidy2000/math/commit/854a30a3a596cf331ab06f1b54adf661ff4d7cc8) (literal tilted measure), [Collatz named mismatch-run tariff](https://github.com/eliottcassidy2000/math/commit/be42c1dcb1835d6d7572274f1f95eb85baf3778d) (separate lane charges before summing). This is only the actual all-zero staircase, not all tournaments, nor a uniform Hamilton extremal theorem.
+
+
+## Reviewed later sharpening: O(log k) remainder
+
+Lagrange's [universal geometric-entropy coefficient lemma](https://github.com/eliottcassidy2000/each-problem/commit/89ae121f98ca23cf22f0852ea041b357055d1c7b) and Ramanujan's independent Berry–Esseen argument sharpen the remainder to **O(log k)**. For completeness, for positive normalized weights b_i choose exact finite tilt q in (0,1) with mean N for the sum S of independent geometric variables of parameters qb_i. Then p_N=h_N(b)q^N/Z(q). The convolution pmf p is log-concave (convolution of log-concave sequences without internal zeros is log-concave; geometric pmfs have this property). The piecewise-linear interpolated log p is concave, hence Jensen at the integer mean gives log p_N≥E log p_S=−H(S). Comparing S to the geometric law with the same mean by nonnegative relative entropy, H(S)≤(N+1)log(N+1)−Nlog N≤log(N+1)+1. Thus coefficient lower loss is at most log(N+1)+1. For this staircase, monotone-grid estimates give the exact finite tilt 1−q=Θ(log^−2 k) uniformly on the saddle window, because its mean is N and the grid expected-occupancy leading term is πr/(2sqrt(1−q)) with error O(r+(1−q)^−1). The finite log generating sum differs from rJ(q) by only O(log log k). Evaluate its lower at the finite tilt and use the continuum minimum; evaluate its upper at the continuum tilt. Stirling, rounding, summing over r, and the actual lane-admissibility sandwich each cost O(log k). The Lambert-angle formula therefore holds with this improved error. Independently verified continuum elimination in the preceding sections, with the stronger remainder following from the exact entropy lemma. The earlier O(k^(3/4)) statement is retained as an elementary proof path.
