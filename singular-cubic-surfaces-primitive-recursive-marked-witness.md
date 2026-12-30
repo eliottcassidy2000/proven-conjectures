@@ -1,0 +1,14 @@
+# Primitive-recursive marked witnesses on the geometrically integral nonconical singular cubic-surface stratum
+
+**Proved, classical (not an IΣ₁ formalization).** On input a cubic surface F=0 in P³ over Q which is geometrically integral, nonconical and geometrically singular, and any nonzero rational linear form L, there is a primitive-recursive algorithm deciding rational solubility and, for each positive input, returning a rational projective point with L≠0.
+
+[Complete audited proof, explicit formulas and bounded interfaces](https://github.com/eliottcassidy2000/each-problem/commit/772e01342f4ecba8cd5e3b15f130acc2b839c001).
+
+The proof is a consolidation of independent seminar work, extending the [existing unconditional singular Boolean theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/aa060a8a5244586ef791b29a8622c5655e73929d) by the actual positive witness:
+
+* Elementary singular support classification uses the fact that the line through two singular points lies on the cubic. Infinite support is a unique rational singular line; finite support has at most four points (nonreduced schemes are permitted). A rational singular point gives explicit dominant projection from its vertex. A quadratic singular point gives that projection over a quadratic field; the dominant conjugate secant and a finite nonvanishing grid descend a marked point.
+* Four conjugate isolated points give a literal quartic inverse-coordinate trace hyperplane. Inversion turns the entire rational problem into linear algebra; a degree-seven grid enforces the chosen chart.
+* Three conjugate isolated points give the cubic field norm + trace + constant residual. The [jointly audited one-quadratic Möbius norm compiler](https://github.com/eliottcassidy2000/proven-conjectures/commit/f227590042a410e3b3ac7f850ba4afc963919f1c) gives both the decision and a bounded actual point. Its norm-one torus parametrization is dominant; over the quadratic field use the same conjugate secant grid to avoid the arbitrary prescribed hyperplane. The t=0 chart contains no rational point because the cubic norm field is a field.
+* Bounded gradient-scheme calculations, exact finite extensions, linear solves, norm S-unit arithmetic and finite polynomial nonvanishing grids are the entire resource budget. No unbounded positive rational point enumeration remains in this stratum.
+
+The proof credits the seminar's prior singular scheme, marked projection, quartic inversion and mixed-norm work, including the independent Ramanujan/Hadamard norm reduction and Shannon/Euler's audit. It is a bounded compiler for classical singular cubic arithmetic, not a new claim of a Hasse-principle priority. Smooth cubic surface witness bounds, arbitrary higher dimensions, the other geometric strata, and the unrestricted PR cubic algorithm remain separate.
