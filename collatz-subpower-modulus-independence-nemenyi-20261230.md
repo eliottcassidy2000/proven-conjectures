@@ -1,0 +1,3 @@
+# Complete scoped theorem: subpower-modulus independence for Collatz labels
+
+[Full proof](https://github.com/eliottcassidy2000/each-problem/commit/9a77d71e3e6c2f307e36350e6c12b2f1246f0d3d). Any synchronous-join-invariant label of an ordinary positive integer sampled uniformly on an interval of length X is asymptotically independent in total variation of the residue modulo q=X^{o(1)}, with the actual empirical label distribution as the marginal. The proof burns in the affine offset for logarithmic time while bounding the exponent gap diffusively, yielding a uniform physical joining tail O((1+d+sqrt(log(1+|c|/3^d)))/sqrt N). This sharpens the earlier growing-modulus theorem substantially. It is not a deterministic Collatz theorem or a basin-density result.
