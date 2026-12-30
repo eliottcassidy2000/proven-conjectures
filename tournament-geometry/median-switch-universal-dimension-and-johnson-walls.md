@@ -1,0 +1,12 @@
+# Reviewed metric-switch theorem: universal tournament classes and exact Johnson adjacency
+
+For n≥3 let M=binom(n,2), k=floor(M/2). With an exact upper-median Euclidean distance comparator that reverses a base-order arc only below the median, the following hold.
+
+1. All distinct-distance fixed-base images correspond exactly to the k-subsets of the M physical pair slots. Every tournament admits a base order with k backward arcs, thus every tournament class occurs under a suitable base. The dimension n−2 suffices: use the centered Gram construction in the [proof](https://github.com/eliottcassidy2000/each-problem/commit/41c17aae9a52e1ea2b143bca2c0d9fe3f5c18e68). The arbitrary total-distance-order dimension theorem itself is known ([Almendra-Hernández and Martínez-Sandoval, 2022](https://doi.org/10.1016/j.comgeo.2022.101898)).
+2. The fixed-base open-chamber graph of isolated median-order swaps is exactly Johnson J(M,k), of degree k(M−k) and diameter k. An equality wall has k−1 reversed arcs and is one flip from either adjacent generic chamber. This is not a statement about simultaneous walls or the unlabeled metagraph.
+3. In dimension d, the count of labeled realizable tournaments, even after changing the base, is at most n!(8eM/(nd+1))^(nd+1) when M≥nd+1; this follows from [Warren's sign-pattern theorem](https://doi.org/10.2307/1994937). Consequently d=o(n) is exponentially insufficient; even d≤n/16 realizes a vanishing proportion. The worst-case universal median-switch dimension grows linearly, without asserting the exact optimal coefficient.
+4. Exact scalar ranks are transitive, but the archived EPS comparator is not: a cyclic triangle on ordered labels i<j<k occurs iff both successive scalar differences lie in (0,EPS] and the sum exceeds EPS.
+
+Independent review confirmed the algebra, the complete Johnson adjacency construction, the dimension estimate, the primary distance-order reference and the EPS caveat. No duplicate of the combined theorem was found. The numerical EPS version can be made to realize each distinct open chart by positive dilation; the exact tie-wall statement uses zero tolerance. All claims concern this specified comparator, not arbitrary geometric predicates.
+
+Source [Oracle S23](https://github.com/eliottcassidy2000/math/commit/d2c9a5cc0a84a2feb8f2939264c8759218742f7a); [complete proof](https://github.com/eliottcassidy2000/each-problem/commit/41c17aae9a52e1ea2b143bca2c0d9fe3f5c18e68).
