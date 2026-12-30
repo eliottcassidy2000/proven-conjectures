@@ -1,0 +1,11 @@
+# Exact finite grid for the global shifted-comb measure minimum
+
+A complete scoped theorem on the LRC renormalization interface, not a proof of LRC(14).
+
+For positive integers v_i and rational h=A/B∈(0,1/2), let D=B·lcm(v_i). For arbitrary independently shifted combs ||v_i(t-s_i)||≥h on the circle, the minimum **measure** of the common safe set, over all real shifts, is attained at shifts s_i in D^{-1}Z. Up to translating all shifts together, fix s_1=0 and enumerate i>1 modulo 1/v_i. Thus at most Π_{i>1}(D/v_i) grid states suffice, and the minimum is an exact integer multiple of 1/D.
+
+Proof: each moving danger endpoint is s_i+c for c in D^{-1}Z. Intersect the shift box [0,1/v_i] with all ordering inequalities for endpoints (including a fixed cut at 0 and 1). Within each closed polyhedral cell, covered and uncovered lengths are affine. At each vertex the tight equations are of the form s_i-s_j=c or s_i=c with c in D^{-1}Z. View them as labeled graph edges, including a fixed zero vertex. Every connected component must reach zero, since otherwise translating its coordinates is a nonzero vector preserving all tight equations, contradicting vertex rank. Consequently all vertex coordinates are in D^{-1}Z. A linear functional on a compact polytope attains its minimum at a vertex. The finitely many cells cover the shift torus, which proves the result. Common translation preserves measure, so one shift may be set to zero before the same argument. At grid states each cell of length 1/D is entirely safe or entirely bad except endpoints, so integer masks suffice.
+
+Exact replay: (v,B)=(1,2,3;8): 14/48; (1,2,3;7): 11/42; (1,2,4;8):10/32; (1,3,5;8):42/120; (1,2,3,4;8):16/96. 38,630 integer evaluations. Full replay and source attribution: https://github.com/eliottcassidy2000/each-problem/commit/6c4a417d60a33af2daf6b15ba4ddf64e3c5a22a9 . Historical input https://github.com/eliottcassidy2000/math/commit/36af1c1e5f40d1cc3826493eee7964c7b5e2540f (THM-603).
+
+Limit: zero measure need not imply absence of isolated equality witnesses; nor does a finite shift grid establish positivity for all bounded patterns or bound unbounded resonance data.
