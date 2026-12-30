@@ -64,3 +64,10 @@ Independent Fermat audit confirmed dominated convergence, elementary binomial pr
 **Sharper certified bracket:** use actual prime products rather than worst-case bounds. For S=10^40, exact prefix primorial ratios give 4Σ_{h=43..9999}ceil(S/J(h,2))=3127342148526168074155536 and 50Σ_{h=2..42}ceil(S/J(h,25))=813153859721420426841200, both independently obtained by Fermat. Together with the exact partial scaled floor at 10^18 and the geometric h≥10000 tail this yields
 \[0.271727844377209120<\mathcal C<0.271727844377209516.\]
 To replay, let pre[0]=1 and pre[i]=pre[i−1]*(s[i]?BigInt(i):1n) for the earlier sieve; J(h,c)=pre[ch−1]/pre[h−1], and ceil(S/J)=(S+J−1)/J. This improves the first certified interval without modifying the count theorem.
+
+
+**Extended independently checked bracket.** For h≤70,c≤40, 2691 density terms, use a recursive weighted constraint count instead of exhaustive prime masks. At common denominator primorial through2799, the partial scaled floor at S=10^40 is 2717278443772091229467156181983432533073. Independent root and Fermat recursions agreed. Exact upper tail units: 4Σ_{h=71..9999}ceil(S/J(h,2))=168289743622860; 80Σ_{h=2..70}ceil(S/J(h,40))=248629067360; the h≥10000 tail is <1 unit. Thus
+\[
+0.2717278443772091229467156181983432533073 < \mathcal C < 0.2717278443772091229467156350521805223295.
+\]
+Reproducible extension: retain the forced-prime clauses of the earlier calculation, with at most19 small-prime bits. For each recursion on remaining prime set and clause list, a zero clause returns0; no clauses returns product of all remaining primes; pick a remaining bit i and sum (a) recursion with all clauses containing i removed, plus (b) (p_i−1) times recursion with i removed from all clauses. Remove i from remaining set in both calls. Duplicate and superset clauses may be discarded. This is the exact numerator of the independent divisibility law. Summing with the common denominator and applying the preceding prefix-prime tail formula yields the displayed integers. Root used 47713 recursive states and reproduced every bound; Fermat used independent minimal-clause weighted SAT.
