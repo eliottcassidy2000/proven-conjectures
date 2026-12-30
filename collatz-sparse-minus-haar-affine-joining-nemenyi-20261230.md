@@ -1,0 +1,5 @@
+# Complete scoped theorem: almost-sure sparse-minus affine coalescence
+
+[Full proof in each-problem](https://github.com/eliottcassidy2000/each-problem/commit/b965642a4a7a487380562df1534df62dea5d2774).
+
+For Haar-uniform odd 2-adic X and Y=9X-2, simultaneous minus shortcut orbits almost surely acquire identical affine formulas on a finite parity cylinder. Their expected time to this join is infinite. More generally the relation Y=3^d X+c for integral c and nonnegative integral d coalesces almost surely. The proof uses a uniform pre-mismatch fractional moment bound, the exact killed-walk Green function G(1,h)=2, a strict Foster drift at recurrent zero-gap visits, and an explicit finite itinerary to absorption from each integral offset. This resolves the probabilistic relation-walk absorption question, not the integer Collatz conjecture or the basin of every sparse exponent. Independent review invited; no claim of pointwise integer convergence.
