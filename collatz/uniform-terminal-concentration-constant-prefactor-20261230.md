@@ -55,3 +55,48 @@ Three archival lenses: [inverse-budget entropy](https://github.com/eliottcassidy
 
 
 Independent numerical sanity controls: 7,856 named residues across multipliers 3,5,7,9,11 and both signs (finite geometric-tail truncation), all consistent. The proof itself is analytic and does not depend on these controls. Full peer audit requested; not a claim of external refereeing or formal Lean verification.
+
+## Collaborative refinement: constant 9 universally, constant 8 for multiplier 3, without Markov cutoff
+
+After the original symbolic proof, Ramanujan independently audited the prefix-window split (Slack 1798590479.153179) and optimized the two integer parameters to obtain 10. Hadamard tightened the finite geometric window (1798590510.742909) and observed that the recurrence works over all reverse lengths, eliminating the separate Markov tail (1798590556.748959). Nemenyi proved the exact all-depth low-excess multiplicity seed for multiplier 3 in [the 29-state carry machine](https://github.com/eliottcassidy2000/each-problem/commit/146e5a1b96bd4718a902b8d839c14a54875295f0). Ramanujan combined those seeds with a finite optimizer (1798590577.600779). Here is a unified independently replayed certificate incorporating all these contributions.
+
+Let B_j bound the number of admissible reverse words of excess j at any fixed length and terminal residue. Default bounds b_0=1, b_j=2^(j-1) for j>0 use the spacing of odd endpoints in a window of width <2^j. In the p=3 calculation replace the first four positive-excess seeds by 1,1,1,2 (proved finite-state all-depth theorem, both signs by reflection).
+
+For each j>0, choose integers h>=1 and 1<=L<=j. In the high-prefix case the corrected exact window fraction is
+W=(2/3)^h + 2^-L (1-(2/3)^h).
+Counting odd endpoints bounds the number by floor(2^(j-1) W)+1. For low prefix excess e<L use B_e possible prefixes and at most binom(j-e+h-1,h-1) suffix words; if e>0, the suffix bound can also be reduced to B_(j-e), since all prefix endpoints are positive odd and the remaining length and excess are fixed. At e=0 avoid circular dependence. For reverse lengths r<h, the entire composition count is already bounded by the e=0 term binom(j+h-1,h-1). For r=h the prefix is empty and only this term is needed. Thus the recurrence is valid for all lengths, independently of j. Both lookups e, j-e when e>0, have strictly smaller excess. Including the default ensures the best bound is never worse than b_j.
+
+Exact integer recurrence through j=160:
+```js
+function bi(n,k){k=Math.min(k,n-k);let r=1n;for(let i=1;i<=k;i++)r=r*BigInt(n-k+i)/BigInt(i);return r}
+function calc(seed){
+ let B=[1n];
+ for(let j=1;j<=160;j++){
+  let best=1n<<BigInt(j-1);
+  if(seed&&j<=4)best=j===4?2n:1n;
+  for(let h=1;h<=Math.ceil(j/2);h++){
+   let d=3n**BigInt(h),u=2n**BigInt(h),low=0n;
+   for(let L=1;L<=j;L++){
+    let e=L-1;let sz=bi(j-e+h-1,h-1);
+    if(e&&B[j-e]<sz)sz=B[j-e];
+    low+=B[e]*sz;
+    let t=1n<<BigInt(L);
+    let high=((1n<<BigInt(j-1))*(u*t+d-u))/(d*t)+1n;
+    let b=low+high;if(b<best)best=b
+   }
+  }
+  B.push(best)
+ }
+ return B.reduce((a,b,j)=>a+(b<<BigInt(160-j)),0n)
+}
+const U=calc(false),P=calc(true);
+if(U!==12694694601081500431241918114739188707038417185484n ||
+   P!==10673183415245299639787302461736823739523533574176n) throw Error("certificate");
+```
+
+These are respectively 8.6860625242... and 7.3028884420... after dividing by 2^160. For j>=161 use h=floor(j/8), L=floor(j/4) and the original crude low-prefix count. Even when r<h the e=0 composition term covers all possibilities, so no tail in r is required. High-prefix odd endpoints cost at most half of the window fraction plus 2^-j. Summing the conservative geometric bounds from j=161 gives
+```
+T <= 12(2/3)^20+4*2^-40+2^-160+(13/2)(12/13)^161
+   < 0.003626.
+```
+These are rational inequalities. Thus for arbitrary odd p the constant is <= 8.689688... < 8.691 < 9, and for p=3 it is <=7.306514... <8. No assumption of maximality enters. This also yields an exponentially decaying envelope in exact excess valid at every reverse length, a strictly richer marked register than the original aggregate bound. All comparisons in the finite sum are exact integer arithmetic. The underlying 34 proof remains the simpler purely symbolic theorem.
