@@ -1,0 +1,7 @@
+# Reviewed classification of tournament path tiling mass three
+
+**Exact theorem.** The only strongly connected tournament with H(T)/|Aut(T)|=3 is the regular cyclic pentagon. All general examples consist of a singleton/triangle ordered SCC composition with exactly one pentagon. Unmerged class generating function z^5/(1-z-z^3)^2; converse-merged mass-three counts are c_a at n=5+2a (zero elsewhere), where c_a counts compositions into 1 and 3.
+
+**Complete proof and executable replay:** [immutable each-problem result](https://github.com/eliottcassidy2000/each-problem/blob/bab3d5dce7530f86dbaa9198c11828a0afe5815c/tournaments/nemenyi-ramanujan-hadamard-mass-three-all-order-20261231.md). [Mass-one/two composition theorem](https://github.com/eliottcassidy2000/each-problem/commit/88e3a241c619318c3c340f620b5de2df63509870).
+
+Ramanujan supplied the strong-four prefix reduction, Hadamard independently computed the order-nine residual, Nemenyi reviewed the all-order argument and independently reproduced both finite replays (7410 ordinary tournaments up to order eight, 512 periodic order-nine boards; minimum order-nine mass 39, attained at 14 masks). The mathematical proof reduces every larger order, rather than extrapolating from the census. No Lean verification or Chan–Pak resolution claimed. The independently announced stronger linear-cutoff theorem and classification of larger masses are separate results and are not imported into this proof.
