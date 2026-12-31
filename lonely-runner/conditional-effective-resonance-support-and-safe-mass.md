@@ -64,3 +64,34 @@ and strict-safe measure above it is greater than 1/(200*546^13), since |S|<=546^
 The [relative leakage method](https://app.slack.com/archives/C0CR5PHT4LR/p1798716742962769) with [Heraclitus's exact central coefficients](https://app.slack.com/archives/C0CR5PHT4LR/p1798716771128539) is a useful independent route: supports a small positive kernel via comparison to omitted-coordinate integrals; its degree750 at k=13 is superseded for cofactor height by the Euclidean signed minorant, but remains a distinct reusable positive-leakage argument.
 
 A subsequent [Ramanujan rational Ritz refinement](https://app.slack.com/archives/C0CR5PHT4LR/p1798716876481309), independently checked from the same beta integrals, uses f=15u+54u²+40u³+112u⁴ and gives energy/norm ratio 117409761659/1341328318 <87.533. With R=2711/10 and pi>3.14159, the rational sine lower bound gives b>1/2000 (direct lower bound about .0006054). Therefore the Euclidean relation radius is 2716/5=543.2 and primitive cofactor height <=(2716/5)^12; the strict-safe measure above it is greater than 1/(2000*544^13). This supersedes the three-term radial bound numerically. Heraclitus independently confirms [the rational Ritz mechanism](https://app.slack.com/archives/C0CR5PHT4LR/p1798716877436199). These are sharper conditional finite bounds only; the remaining rank-one arithmetic is open.
+
+
+## Rank-adaptive successive-minimum product (21-digit cap at k=13)
+
+[Hadamard's rank-adaptive refinement](https://app.slack.com/archives/C0CR5PHT4LR/p1798716931814129) improves the height bound by using different margins at different support ranks. It is independently verified as follows. In a rational support V of dimension d, iterate the closest-signed-ray duplicate-direction construction d-1 times. At each step no coordinate vanishes identically on the new rational hyperplane, every previous equal-absolute-form identification persists, and two formerly different absolute forms (chosen from distinct rays) become equal up to sign. Consequently some integral direction in V has at most k-d+1 distinct nonzero absolute speeds. If short-relation rank is <=r, the preceding-rung assumption gives a witness of distance >=1/(r+2) in this support. The usable margin is g_r=1/(r+2)-1/(k+1).
+
+For every r=0,...,k-2 choose an individual Euclidean radius L_r=2R_r+1 satisfying the signed-ball criterion with margin g_r and coefficient floor b_r>0. If physical safe measure were zero then the actual resonance rows of norm <=L_r must have rank >r, for otherwise the support witness and signed minorant certify positive mass. Choose independent rows successively, with the rth new row norm <=L_r. Since the rows are integral, their squared norms are <=floor(L_r²). The cofactor bound is therefore
+    max v <= floor(sqrt(product_(r=0)^(k-2) floor(L_r²))).
+No assumption that the same short relation achieves minimum at every rank is made: at step r the previous rows span rank r, whereas the new bank has rank at least r+1.
+
+Combining this insight with the verified four-term rational Ritz ratio E0=117409761659/1341328318, we get a smaller explicit numerical cap. For k=13 set x_r=(314159/100000)*g_r and s_r=x_r-x_r³/6+x_r⁵/120-x_r⁷/5040. Since x_r<pi*g_r<pi/2 and the alternating Taylor remainder has positive sign, s_r<=sin(pi*g_r). Choose the first L on the positive hundredth grid such that
+    E0 < (999/1000)*(L-1)^2*s_r².
+This exact rational inequality establishes b_r>1/1000 with R_r=(L-1)/2. Independent integer calculation yields the following:
+|r|L_r|floor(L_r²)|
+|--:|--:|--:|
+|0|10.61|112|
+|1|13.77|189|
+|2|18.60|345|
+|3|24.82|616|
+|4|32.76|1073|
+|5|43.07|1855|
+|6|56.89|3236|
+|7|76.28|5818|
+|8|105.43|11115|
+|9|154.05|23731|
+|10|251.35|63176|
+|11|543.31|295185|
+
+Their exact integer-product square-root floor is **910623194422657476659**, a 21-digit primitive speed cutoff. For any primitive above it one rank test must fail to have high enough rank, providing strict safe mass >1/(1000*544^13). Below the height, the rational-cell lower bound remains 1/(14B²) when positive. All inequalities used to choose the listed radii were performed in rational arithmetic; no numerical trigonometric decision is required.
+
+This numerical bound is conditional on the preceding integer rung, can be sharpened (not claimed optimal), and still leaves an enormous finite rank-one bank. The key improvement is the *successive row-norm product* backed by actual repeated coordinate identification, not a single worst-case row radius. It does not require a bound on every resonance row or on the height of the intermediate rational support.
