@@ -95,3 +95,32 @@ This exact rational inequality establishes b_r>1/1000 with R_r=(L-1)/2. Independ
 Their exact integer-product square-root floor is **910623194422657476659**, a 21-digit primitive speed cutoff. For any primitive above it one rank test must fail to have high enough rank, providing strict safe mass >1/(1000*544^13). Below the height, the rational-cell lower bound remains 1/(14B²) when positive. All inequalities used to choose the listed radii were performed in rational arithmetic; no numerical trigonometric decision is required.
 
 This numerical bound is conditional on the preceding integer rung, can be sharpened (not claimed optimal), and still leaves an enormous finite rank-one bank. The key improvement is the *successive row-norm product* backed by actual repeated coordinate identification, not a single worst-case row radius. It does not require a bound on every resonance row or on the height of the intermediate rational support.
+
+
+## Quotient-frequency Gram-Schmidt selector: 19-digit height, exact rational dimension-dependent trials
+
+[Hadamard's quotient-space refinement](https://app.slack.com/archives/C0CR5PHT4LR/p1798717078069559) makes the signed ball proof run in the actual declining support dimension. We independently check the mechanism and sharpen its constants with dimension-specific rational Ritz polynomials.
+
+Retain independent physical integer resonance rows a_1,...,a_r. Let V be their orthogonal space and pi_V orthogonal projection. The lattice Lambda=pi_V Z^k is discrete of rank d=k-r because V is rational, and is the character lattice of the connected rational subtorus H. On a shifted radius-R ball in this lattice use the same finite Dirichlet adjacency but with projected shifts ±pi_V e_i, including their multiplicities (a zero shift contributes a loop and no energy). On V the frame identity sum_i (pi_V e_i)(pi_V e_i)^T = I_V holds. Averaging lattice samples over a fundamental cell now bounds the discrete edge energy by the d-dimensional continuum gradient energy via the same unit-segment Cauchy inequality, with the frame identity converting all directional derivatives to the actual gradient. Thus the preceding signed minorant proof runs unchanged in the character group Lambda. Its support has norm <=L=2R+1.
+
+The preceding-rung duplicate construction gives x0 in H at margin g_r. If no nonzero character of the minorant annihilates v, the integral over the physical circle is its strictly positive constant coefficient (>0), whereas zero physical safe mass would make the signed minorant nonpositive almost everywhere. Thus at zero mass there must be a nonzero Lambda character xi with xi dot v=0 and norm <=L. Take any integer lift a_(r+1) with pi_V a_(r+1)=xi. This is an independent actual physical resonance, with Gram-Schmidt length ||xi||<=L even if its ambient integer height is much larger. Iterate up to k-1 rows; Hadamard's volume bound for the actual cofactor vector is the product of projected lengths. Unlike the ambient integer-row method, individual projected norms need not have integer squares, so no separate floor of L² is taken.
+
+The following rational trials f=sum_j w_j y^j, y=(1-||x||²/R²)_+, were chosen per dimension, with their exact beta quotient E0 and hundredth-unit L threshold satisfying E0 < (999/1000)(L-1)^2 s_r², where the rational sine lower bound s_r is the same as above. Each b_r>1/1000.
+|r|dimension d|integer trial coefficients|exact E0|L_r|
+|--:|--:|--|--|--:|
+|0|13|15,54,40,112|117409761659/1341328318|10.61|
+|1|12|10,18,71|459824/5973|12.98|
+|2|11|10,17,58|1217565283/18177186|16.40|
+|3|10|10,17,46|623007/10816|20.33|
+|4|9|10,16,36|165428949/3387074|24.73|
+|5|8|10,15,27|154176/3787|29.69|
+|6|7|10,14,20|172133255/5181614|35.43|
+|7|6|10,13,14|247380/9379|42.33|
+|8|5|10,11,9|9280351/459626|51.16|
+|9|4|10,10,5|1248/85|63.69|
+|10|3|10,7,3|560029/56742|85.07|
+|11|2|10,5,1|20993/3630|140.40|
+
+The product of the exact displayed rationals L_r is 153730625221812482910049838920411088457/78125000000000000000. Its integer floor is **1967752002839199781**. This is the improved conditional primitive height cap at k=13. The calculation checks rational inequalities; no numerical eigenvalue is assumed.
+
+The associated mass lower bound remains explicit, though not simply the ambient ball bound: the preceding row wedge volume is <=P_r=prod_{j<r}L_j (P_0=1). Every nonzero xi in the projected lattice has ||xi||>=1/P_r, since appending an integer lift gives an integral nonzero wedge of norm >=1. Packing disjoint radius 1/(2P_r) balls inside a radius R+1/(2P_r) ball gives |S|<=(1+2R P_r)^d. Normalize K by its total maximum or use squared-norm normalization and Cauchy-Schwarz; the constant coefficient comparison gives strict-safe mass >=1/[1000(1+(L_r-1)P_r)^d] if a new resonance is absent. Above the claimed height some stage must lack a new short relation, and the minimum of these explicit lower bounds is positive. Below the height the endpoint cell lower bound still holds. The finite bank is far too large for naive enumeration, and no unrestricted LRC proof follows.
