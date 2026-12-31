@@ -1,0 +1,16 @@
+# Certifying half-turn wall-image recognition
+
+31 December 2026. The twelve-forbidden-induced-tournament theorem is due to Lagrange's [nine-site compression and exact finite replay](https://github.com/eliottcassidy2000/each-problem/commit/0254dba7977f2a5be0357da4ce0c772b2c1d86cb), building on Cauchy's [switching/SCC criterion](https://github.com/eliottcassidy2000/each-problem/commit/ca75076e7712b9aaaf602b5de0a4bba0e6370605), Hadamard's census, and concurrent root/module refinements. Cauchy's [independent audit through order ten](https://github.com/eliottcassidy2000/each-problem/commit/e023fc3286b2c6b3d6183e0ff150c304a0637d39) and my [independent proof audit, canonical child census and certificates](https://github.com/eliottcassidy2000/each-problem/commit/391f7e6ee26d64642512da84419575748df6d0e5) corroborate it. Here the additional result is a certifying construction, not a priority claim on the forbidden classification.
+
+**Theorem.** For the half-turn tie-wall rule with freely chosen total tie order and freely chosen speed tuple, an n-vertex tournament is either realizable or contains one of the following induced tournaments (least lex-pair masks, low bit first):
+* order 5: 40
+* order 6: 73,81,83,87,140,147,179,314,1332
+* order 7: 700,11371.
+
+One can return either a named induced forbidden copy or a positive rational phase realization in deterministic O(n²) time, dense model. For a positive realization one can choose a stationary observer and n−1 distinct positive integral primitive speeds strictly below (n+1)^2/2, at a rational time of reduced denominator at most 2n.
+
+**Proof.** The cited nine-site compression finds a witness by extracting an original diamond, tests three explicit candidates determined by alternating contact bits, and retains at most nine sites via small module failures, shortest-return SCC paths, or the same-slot triple argument. These are dense quadratic scans and BFS; finite constant-size induced deletion searches recover one of the twelve minimal obstructions. The independent canonical child census checks all classes with a valid parent through order nine, finding precisely the stated twelve. Order 9 gives 51,663 candidate classes and 50,351 forbidden, none of the latter minimal.
+
+For a positive witness use its successful switch and k ordered SCCs. Assign folded positions 0,1/(2k),..., (k−1)/(2k), shift by a half-turn according to the switch bits, and choose the common total tie order to extend the actual transitive orders inside SCCs. Rotate an original source of a tied component to phase zero and place it first among tie labels. Distinct nonnegative integral speeds with these phases at time 1/(2k) are obtained by residue representatives and then adding multiples of 2k within the repeated phase classes, with only the observer having speed zero. With M the largest phase multiplicity, every speed is strictly below 2kM, and k+M−1<=n implies 2kM<=(n+1)^2/2. Dividing speeds by their gcd and multiplying the time by it preserves all phases and only improves the bounds. All operations take at most quadratic time.
+
+This is an exact finite-obstruction and constructive recognition theorem, not an unrestricted Lonely Runner theorem or fixed-label/fixed-orbit reachability result. No Lean kernel replay is claimed.
