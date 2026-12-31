@@ -1,0 +1,21 @@
+# Exact triangle-only criterion for claw-free perfect odd-cycle conflict graphs
+
+This closes the scoped classification replacing the false universal claw-free/perfect conjectures archived in opus S5. Complete proof and reproducible exact replay: [each-problem, 74b53385](https://github.com/eliottcassidy2000/each-problem/commit/74b53385aabe42fc4e2986490388197d25c4dea6).
+
+For a tournament T, Omega has a vertex for each actual directed odd cycle occurrence, edges for intersecting supports. For each strong component C, form D_3(C) whose vertices are directed triangles of C and whose edges signify DISJOINT support. Then:
+
+1. Omega(T) contains an induced K_(1,r) for r>=2 iff some strong component contains r vertex-disjoint directed triangles.
+2. **Omega(T) is both claw-free and perfect iff D_3(C) is bipartite for EVERY strong component C.**
+3. This recognizes that class in O(n^6), without enumerating a single long directed cycle (dense disjointness graph on O(n³) named triangles, BFS bipartiteness). It is not a polynomial-time Hamilton count algorithm.
+
+Proof of (1): every directed cycle belongs to one strong component; if leaves are disjoint and all touch the center, they all belong to that same component. Each contains a directed triangle, since no cyclic tournament is triangle-free. Conversely, given r>=2 disjoint triangles in a strong component on s sites, choose a directed odd cycle of length s for odd s, or s−1 for even s. It intersects each triangle, since at most one site missed, and is distinct from every leaf. Existence follows by directed pancyclicity of a strong tournament (elementary extension proof in [S4](https://github.com/eliottcassidy2000/each-problem/commit/3b692821bf415ff07cce05783e32c62d56d5a0db)). This realizes the full induced star, no cross-component arcs are needed.
+
+Proof of (2): because Omega is a disjoint union across SCCs, deal with each separately. The full disjointness graph D is its complement locally. Choose one directed triangle in every odd cycle's support: disjoint cycles map to disjoint triangles, giving a graph homomorphism D→D_3, and D_3 is an induced subgraph of D. Thus D is bipartite iff D_3 is bipartite, with literal coloring of every cycle obtained by its marked triangle. If D_3 bipartite then no three disjoint triangles, so (1) gives claw-freeness, and the complement of bipartite D is perfect: on any induced subset, chromatic number is number of vertices minus maximum matching of D (classes have at most two vertices); clique number is number of vertices minus minimum vertex cover of D. König's theorem makes these equal. Conversely suppose Omega claw-free and perfect. By (1) the local D_3 is triangle-free. If D_3 is nonbipartite, its shortest odd cycle is induced, of length 2k+1>=5. On the corresponding triangles Omega induces its complement, which has clique number k and chromatic number k+1, contradicting perfection. This proves exact equivalence without invoking a general perfect graph recognition algorithm.
+
+Note that a direct check across different SCCs would give false triangle-pack obstructions: triangles in different SCCs cannot meet one common center. The criterion must retain the named component. It complements [S14's nonreal-root family](https://github.com/eliottcassidy2000/each-problem/commit/5ca1fb7079976989fe8ac4f92a9c8bd4d3f4654c) and [peer sparse-overlap theorem](https://github.com/eliottcassidy2000/each-problem/commit/743f45187751c8d175816246a994c08dee641c73). No general perfectness-only recognition is claimed for boards that do contain claws.
+
+At order <=6 all directed triangles disjointness graphs are matchings or empty, so both properties hold. At n=7 a concrete row-mask witness [102,20,112,23,33,74,26] (zero-based) has induced disjoint-triple 7-cycle on the support masks [19,44,81,38,73,50,76]; hence full conflict graph not perfect, despite still claw-free. At n=9 take three disjoint cyclic triangles in a lexicographic directed 3-cycle of blocks; a Hamilton cycle intersects all, giving first possible claw.
+
+
+
+Scope: characterization of the conjunction of claw-freeness and perfection, not perfection alone; no general polynomial Hamilton-count algorithm. The result is a direct proof using the established elementary graph facts, not an assertion of an independent external review.
