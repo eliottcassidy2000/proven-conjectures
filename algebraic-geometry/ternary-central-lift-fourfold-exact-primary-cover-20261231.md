@@ -127,3 +127,8 @@ Ramanujan independently found another seven-dimensional common isotropic graph (
 10000000 22210110
 ```
 The equally valid independent witness and algebra checks complete this scoped exact covering-degree theorem. Source research commit: https://github.com/eliottcassidy2000/each-problem/commit/aee6e5a1c2e8cb60d3813264e869119bfe1f64c8 . This remains independent of the proposed geometric-origin theorem.
+
+
+## Self-contained primary-layer argument
+
+For fixed s let N=8s and let the same three integer matrices act on R^N, R=Z/3^e. Since A is perfect, an isotropic subgroup H has layers H_i given by the image of H intersect 3^iR^N in 3^iR^N/3^(i+1)R^N, identified with F_3^N. Write d_i=dim H_i. The order of H is 3^(sum_i d_i). Multiplying the i-th and (e−1−i)-th layer representatives shows they are orthogonal for A mod 3, so d_i+d_(e−1−i)<=N. If e=2a, all layers pair off, and 3^aR^N is isotropic for every marked form and attains order 3^(aN). If e=2a+1, the lone layer H_a must be simultaneously isotropic for A,B,C mod 3, hence has dimension at most alpha(s)=4s−1[4 does not divide s]. The other layers total at most aN. For any maximal common field-isotropic W of dimension alpha(s), the subgroup consisting of 3^a x with x mod 3 in W has order 3^(aN+alpha(s)) and is isotropic for all three forms, since each product carries 3^(e−1). This attains the bound. A lift sublattice is precisely a sublattice whose commutator pairing vanishes (choose commuting lifts of each basis element), and the inverse image of a largest isotropic subgroup gives minimum index. Dividing 3^(eN) by the maximal subgroup order yields 3^(4se+[e odd][4 does not divide s]). This completes the proof without invoking the separate primary-layer note.
