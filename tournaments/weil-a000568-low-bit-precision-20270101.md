@@ -26,4 +26,4 @@ since all gcd1 pair products ≡n−1 mod4 and their count is φ(n)/2, while gcd
 
 Replay: independent exact full partition enumeration for each n=5…65 except6, plus full prior outputs n80,90,100, compare modular compiler at h=8 and explicit formula mod8 (126 exact comparisons). Three additional direct compiler/formula comparisons n101,150,200 mod8 give B_n residues 3,4,0. Total 129 checks. No full 151-line archived b-file was retrieved; the source's n150 claim is not newly replayed here. This is an all-n few-cycle precision theorem, not an OEIS submission.
 
-Verified companion: https://github.com/eliottcassidy2000/each-problem/commit/11ee93748a4c8a1c09ba0baa0db3b133cb6e8ba7
+Verified companion: https://github.com/eliottcassidy2000/each-problem/commit/11ee93748a4c8a1c09ba0baa0db3b133cb6e8ba8
